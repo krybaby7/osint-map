@@ -1,0 +1,880 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THEATER WATCH — Key Figures</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=JetBrains+Mono:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --bg: #060d08;
+            --bg2: #0a120c;
+            --green: #00ff88;
+            --gdim: #00ff8860;
+            --gfaint: #00ff8820;
+            --red: #ff3366;
+            --orange: #ffaa00;
+            --blue: #3b82f6;
+            --purple: #8b5cf6;
+            --cyan: #06b6d4;
+            --pbg: rgba(6, 13, 8, 0.92);
+            --brd: rgba(0, 255, 136, 0.12);
+
+            --status-alive: #00ff88;
+            --status-killed: #ff3366;
+            --status-stranded: #ffaa00;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'JetBrains Mono', 'Share Tech Mono', monospace;
+            background: var(--bg);
+            color: var(--green);
+            overflow-x: hidden;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--bg);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--gdim);
+            border-radius: 3px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: var(--green);
+        }
+
+        #header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: linear-gradient(180deg, var(--pbg), rgba(6, 13, 8, .7));
+            border-bottom: 1px solid var(--brd);
+            padding: 12px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            backdrop-filter: blur(10px);
+        }
+
+        #header .logo {
+            display: flex;
+            flex-direction: column;
+        }
+
+        #header .logo h1 {
+            font-size: 18px;
+            letter-spacing: 4px;
+            font-weight: 700;
+            background: linear-gradient(135deg, var(--green), #00aa55);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-transform: uppercase;
+        }
+
+        #header .logo .sub {
+            font-size: 10px;
+            color: var(--gdim);
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-top: 2px;
+        }
+
+        .nav-actions {
+            display: flex;
+            gap: 12px;
+        }
+
+        .btn {
+            padding: 8px 16px;
+            border: 1px solid var(--brd);
+            background: rgba(0, 255, 136, .05);
+            color: var(--green);
+            font-family: inherit;
+            font-size: 11px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            cursor: pointer;
+            border-radius: 4px;
+            transition: all .2s ease;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .btn:hover {
+            background: rgba(0, 255, 136, .15);
+            border-color: var(--green);
+            box-shadow: 0 0 15px rgba(0, 255, 136, 0.2);
+        }
+
+        main {
+            flex: 1;
+            padding: 32px 24px;
+            max-width: 1400px;
+            margin: 0 auto;
+            width: 100%;
+        }
+
+        .loading {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 50vh;
+            color: var(--gdim);
+            font-size: 14px;
+            letter-spacing: 2px;
+        }
+
+        .spinner {
+            width: 40px;
+            height: 40px;
+            border: 2px solid var(--gfaint);
+            border-top-color: var(--green);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin-bottom: 16px;
+        }
+
+        @keyframes spin {
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        .dashboard-header {
+            margin-bottom: 40px;
+            border-bottom: 1px solid var(--brd);
+            padding-bottom: 20px;
+        }
+
+        .dashboard-title {
+            font-family: 'Share Tech Mono', monospace;
+            font-size: 28px;
+            color: #e0ffe8;
+            letter-spacing: 2px;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+        }
+
+        .dashboard-meta {
+            display: flex;
+            gap: 24px;
+            font-size: 11px;
+            color: var(--gdim);
+            margin-bottom: 24px;
+        }
+
+        .filter-bar {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+            margin-bottom: 16px;
+        }
+
+        .filter-input,
+        .filter-select {
+            background: rgba(0, 0, 0, 0.4);
+            border: 1px solid var(--brd);
+            color: #e0ffe8;
+            padding: 10px 14px;
+            border-radius: 4px;
+            font-family: inherit;
+            font-size: 11px;
+            outline: none;
+            transition: all 0.2s;
+        }
+
+        .filter-input:focus,
+        .filter-select:focus {
+            border-color: var(--green);
+            box-shadow: 0 0 10px rgba(0, 255, 136, 0.1);
+        }
+
+        .filter-input {
+            flex: 1;
+            min-width: 250px;
+        }
+
+        .filter-select {
+            min-width: 160px;
+            cursor: pointer;
+        }
+
+        .filter-select option {
+            background: var(--bg);
+            color: var(--green);
+        }
+
+        .meta-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .meta-value {
+            color: var(--cyan);
+        }
+
+        .side-section {
+            margin-bottom: 48px;
+        }
+
+        .side-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 24px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid var(--gfaint);
+        }
+
+        .side-title {
+            font-size: 20px;
+            color: #ffffff;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-weight: 700;
+        }
+
+        .category-section {
+            margin-bottom: 32px;
+            margin-left: 16px;
+        }
+
+        .category-title {
+            font-size: 14px;
+            color: var(--cyan);
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .category-title::before {
+            content: '';
+            display: inline-block;
+            width: 6px;
+            height: 6px;
+            background: var(--cyan);
+            border-radius: 50%;
+        }
+
+        .figures-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .figure-card {
+            background: var(--pbg);
+            border: 1px solid var(--brd);
+            border-radius: 6px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+        }
+
+        .figure-card:hover {
+            border-color: var(--gdim);
+            box-shadow: 0 4px 20px rgba(0, 255, 136, 0.1);
+            transform: translateY(-2px);
+        }
+
+        .card-header {
+            display: flex;
+            padding: 16px;
+            border-bottom: 1px solid var(--gfaint);
+            background: rgba(0, 0, 0, 0.2);
+            gap: 16px;
+        }
+
+        .figure-image {
+            width: 70px;
+            height: 70px;
+            border-radius: 4px;
+            object-fit: cover;
+            border: 1px solid var(--gdim);
+            background: var(--bg2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--gdim);
+            font-size: 24px;
+            flex-shrink: 0;
+        }
+
+        .figure-image-placeholder {
+            width: 70px;
+            height: 70px;
+            border-radius: 4px;
+            border: 1px dashed var(--gdim);
+            background: var(--bg2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--gdim);
+            font-size: 24px;
+            font-family: 'Share Tech Mono', monospace;
+            flex-shrink: 0;
+        }
+
+        .figure-info {
+            flex: 1;
+            min-width: 0;
+            /* for text truncation */
+        }
+
+        .figure-name {
+            font-size: 16px;
+            color: #e0ffe8;
+            font-weight: 700;
+            margin-bottom: 4px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .figure-role {
+            font-size: 11px;
+            color: var(--cyan);
+            line-height: 1.4;
+            margin-bottom: 8px;
+        }
+
+        .status-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            padding: 2px 8px;
+            border-radius: 3px;
+            font-size: 9px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid transparent;
+        }
+
+        .status-dot {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+        }
+
+        .status-alive {
+            color: var(--status-alive);
+            background: rgba(0, 255, 136, 0.1);
+            border-color: rgba(0, 255, 136, 0.3);
+        }
+
+        .status-alive .status-dot {
+            background-color: var(--status-alive);
+            box-shadow: 0 0 5px var(--status-alive);
+        }
+
+        .status-killed {
+            color: var(--status-killed);
+            background: rgba(255, 51, 102, 0.1);
+            border-color: rgba(255, 51, 102, 0.3);
+        }
+
+        .status-killed .status-dot {
+            background-color: var(--status-killed);
+            box-shadow: 0 0 5px var(--status-killed);
+        }
+
+        .status-stranded {
+            color: var(--status-stranded);
+            background: rgba(255, 170, 0, 0.1);
+            border-color: rgba(255, 170, 0, 0.3);
+        }
+
+        .status-stranded .status-dot {
+            background-color: var(--status-stranded);
+            box-shadow: 0 0 5px var(--status-stranded);
+        }
+
+        .card-body {
+            padding: 16px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .figure-sig {
+            font-size: 11px;
+            color: #c0e8d0;
+            line-height: 1.6;
+            margin-bottom: 16px;
+            flex: 1;
+        }
+
+        .figure-sig-label {
+            font-size: 9px;
+            color: var(--gdim);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 4px;
+            display: block;
+        }
+
+        .social-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: auto;
+            padding-top: 12px;
+            border-top: 1px dashed var(--gfaint);
+        }
+
+        .social-link {
+            font-size: 9px;
+            padding: 4px 8px;
+            background: rgba(0, 255, 136, 0.05);
+            border: 1px solid var(--brd);
+            border-radius: 3px;
+            color: var(--gdim);
+            text-decoration: none;
+            transition: all 0.2s;
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .social-link:hover {
+            color: var(--green);
+            border-color: var(--gdim);
+            background: rgba(0, 255, 136, 0.1);
+        }
+
+        .social-note {
+            font-size: 9px;
+            color: var(--gdim);
+            font-style: italic;
+        }
+
+        .extra-info {
+            font-size: 10px;
+            color: var(--orange);
+            margin-top: 8px;
+            padding: 4px 8px;
+            background: rgba(255, 170, 0, 0.1);
+            border-left: 2px solid var(--orange);
+        }
+
+        /* Error state */
+        .error-container {
+            background: rgba(255, 51, 102, 0.1);
+            border: 1px solid var(--red);
+            padding: 20px;
+            border-radius: 6px;
+            color: #ffcccc;
+            text-align: center;
+        }
+
+        .error-title {
+            color: var(--red);
+            font-size: 16px;
+            margin-bottom: 8px;
+            font-weight: bold;
+        }
+
+        @media (max-width: 768px) {
+            .figures-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .dashboard-meta {
+                flex-direction: column;
+                gap: 8px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header id="header">
+        <div class="logo">
+            <h1>THEATER WATCH</h1>
+            <div class="sub">Key Figures Database</div>
+        </div>
+        <div class="nav-actions">
+            <a href="osint-map.html" class="btn">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M15 18l-6-6 6-6" />
+                </svg>
+                Return to Map
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <div id="loading" class="loading">
+            <div class="spinner"></div>
+            <div>ACCESSING DATABASE...</div>
+        </div>
+
+        <div id="dashboard-content" style="display: none;">
+            <div class="dashboard-header">
+                <h2 class="dashboard-title" id="page-title">Loading...</h2>
+                <div class="dashboard-meta">
+                    <div class="meta-item">
+                        <span>LAST UPDATED:</span>
+                        <span class="meta-value" id="meta-updated">...</span>
+                    </div>
+                    <div class="meta-item">
+                        <span>CONFLICT START:</span>
+                        <span class="meta-value" id="meta-start">...</span>
+                    </div>
+                </div>
+
+                <div class="filter-bar" id="filter-bar" style="display: none;">
+                    <input type="text" id="filter-search" class="filter-input" placeholder="Search by name or role...">
+                    <select id="filter-side" class="filter-select">
+                        <option value="all">All Sides</option>
+                    </select>
+                    <select id="filter-status" class="filter-select">
+                        <option value="all">All Statuses</option>
+                        <option value="alive">Alive</option>
+                        <option value="killed">Killed / Dead</option>
+                        <option value="stranded">Stranded / Missing</option>
+                    </select>
+                </div>
+            </div>
+
+            <div id="sides-container">
+                <!-- Content injected by JS -->
+            </div>
+        </div>
+    </main>
+
+    <script>
+        let globalKeyFiguresData = null;
+
+        document.addEventListener('DOMContentLoaded', () => {
+            fetchKeyFiguresData();
+
+            document.getElementById('filter-search').addEventListener('input', applyFilters);
+            document.getElementById('filter-side').addEventListener('change', applyFilters);
+            document.getElementById('filter-status').addEventListener('change', applyFilters);
+        });
+
+        async function fetchKeyFiguresData() {
+            try {
+                const response = await fetch('iran_usa_israel_war_key_figures.json');
+
+                if (!response.ok) {
+                    throw new Error(`HTTP error! status: ${response.status}`);
+                }
+
+                const data = await response.json();
+                globalKeyFiguresData = data;
+
+                if (data.sides) {
+                    const sideSelect = document.getElementById('filter-side');
+                    for (const sideKey of Object.keys(data.sides)) {
+                        const option = document.createElement('option');
+                        option.value = sideKey;
+                        option.textContent = formatSideName(sideKey);
+                        sideSelect.appendChild(option);
+                    }
+                }
+
+                document.getElementById('filter-bar').style.display = 'flex';
+
+                renderDashboard(data);
+            } catch (error) {
+                console.error("Could not load key figures data:", error);
+                showError(error.message);
+            }
+        }
+
+        function showError(message) {
+            document.getElementById('loading').style.display = 'none';
+            const container = document.getElementById('dashboard-content');
+            container.style.display = 'block';
+            container.innerHTML = `
+        <div class="error-container">
+          <div class="error-title">SYSTEM ERROR: FAILED TO LOAD DATABASE</div>
+          <p>Unable to retrieve key figures data. Ensure iran_usa_israel_war_key_figures.json is accessible.</p>
+          <p style="font-size: 10px; margin-top: 10px; color: rgba(255,255,255,0.5);">Details: ${message}</p>
+        </div>
+      `;
+        }
+
+        function formatSideName(key) {
+            const names = {
+                'united_states': 'United States',
+                'israel': 'Israel',
+                'iran_regime': 'Iran Regime',
+                'iran_aligned_proxies': 'Iran-Aligned Proxies',
+                'iranian_opposition_in_exile': 'Iranian Opposition in Exile',
+                'gulf_states_involved': 'Gulf States Involved',
+                'mediators_and_neutral_parties': 'Mediators & Neutral Parties',
+                'notable_expats_and_celebrities_in_region': 'Notable Expats & Celebrities'
+            };
+
+            return names[key] || key.replace(/_/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
+        }
+
+        function formatCategoryName(key) {
+            return key.replace(/_/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
+        }
+
+        function getStatusClass(status) {
+            if (!status) return 'status-alive';
+            const s = status.toLowerCase();
+            if (s.includes('killed') || s.includes('dead')) return 'status-killed';
+            if (s.includes('stranded') || s.includes('missing')) return 'status-stranded';
+            return 'status-alive';
+        }
+
+        function createInitials(name) {
+            return name.split(' ').map(n => n[0]).join('').substring(0, 2).toUpperCase();
+        }
+
+        function createSocialLinksHTML(socialMedia) {
+            if (!socialMedia) return '';
+
+            if (socialMedia.note) {
+                return `<span class="social-note">${socialMedia.note}</span>`;
+            }
+
+            let html = '';
+            for (const [platform, handle] of Object.entries(socialMedia)) {
+                if (platform !== 'note') {
+                    // Format platform name for display
+                    let displayPlatform = platform.charAt(0).toUpperCase() + platform.slice(1);
+                    if (platform === 'x_twitter') displayPlatform = 'X (Twitter)';
+                    if (platform === 'x_official') displayPlatform = 'X (Official)';
+
+                    let url = '#';
+                    let rawHandle = handle.replace(/^@/, '');
+
+                    if (platform === 'x_twitter' || platform === 'x_official') {
+                        url = `https://x.com/${rawHandle}`;
+                    } else if (platform === 'instagram') {
+                        url = `https://instagram.com/${rawHandle}`;
+                    } else if (platform === 'facebook') {
+                        url = `https://facebook.com/${rawHandle}`;
+                    } else if (platform === 'telegram') {
+                        if (rawHandle.includes('t.me')) {
+                            url = `https://${rawHandle}`;
+                        } else {
+                            url = `https://t.me/${rawHandle}`;
+                        }
+                    } else if (platform === 'youtube') {
+                        url = `https://www.youtube.com/results?search_query=${encodeURIComponent(rawHandle)}`;
+                    }
+
+                    html += `<a href="${url}" target="_blank" rel="noopener noreferrer" class="social-link"><strong>${displayPlatform}:</strong> ${handle}</a>`;
+                }
+            }
+            return html;
+        }
+
+        function figureMatches(figure, searchTerm, statusFilter) {
+            if (statusFilter !== 'all') {
+                const statusClass = getStatusClass(figure.status);
+                if (statusFilter === 'alive' && statusClass !== 'status-alive') return false;
+                if (statusFilter === 'killed' && statusClass !== 'status-killed') return false;
+                if (statusFilter === 'stranded' && statusClass !== 'status-stranded') return false;
+            }
+            if (searchTerm) {
+                const name = (figure.name || '').toLowerCase();
+                const role = (figure.role || '').toLowerCase();
+                if (!name.includes(searchTerm) && !role.includes(searchTerm)) return false;
+            }
+            return true;
+        }
+
+        function applyFilters() {
+            if (!globalKeyFiguresData) return;
+
+            const searchTerm = document.getElementById('filter-search').value.toLowerCase();
+            const sideFilter = document.getElementById('filter-side').value;
+            const statusFilter = document.getElementById('filter-status').value;
+
+            const filteredData = { ...globalKeyFiguresData, sides: {} };
+
+            if (globalKeyFiguresData.sides) {
+                for (const [sideKey, sideData] of Object.entries(globalKeyFiguresData.sides)) {
+                    if (sideFilter !== 'all' && sideKey !== sideFilter) continue;
+
+                    const isFlatList = Array.isArray(sideData);
+
+                    if (isFlatList) {
+                        const filteredFigures = sideData.filter(figure => figureMatches(figure, searchTerm, statusFilter));
+                        if (filteredFigures.length > 0) {
+                            filteredData.sides[sideKey] = filteredFigures;
+                        }
+                    } else {
+                        const newSideCategories = {};
+                        let hasAny = false;
+                        for (const [categoryKey, categoryData] of Object.entries(sideData)) {
+                            if (categoryKey === 'description') {
+                                newSideCategories[categoryKey] = categoryData;
+                                continue;
+                            }
+                            if (Array.isArray(categoryData)) {
+                                const filteredFigures = categoryData.filter(figure => figureMatches(figure, searchTerm, statusFilter));
+                                if (filteredFigures.length > 0) {
+                                    newSideCategories[categoryKey] = filteredFigures;
+                                    hasAny = true;
+                                }
+                            }
+                        }
+                        if (hasAny) {
+                            filteredData.sides[sideKey] = newSideCategories;
+                        }
+                    }
+                }
+            }
+
+            renderDashboardContentOnly(filteredData);
+        }
+
+        function createFigureCard(figure) {
+            // Determine image HTML
+            let imageHtml = '';
+            if (figure.image_url) {
+                imageHtml = `<img src="${figure.image_url}" alt="${figure.name}" class="figure-image" onerror="this.onerror=null; this.parentNode.innerHTML='<div class=\\'figure-image-placeholder\\'>${createInitials(figure.name)}</div>';">`;
+            } else {
+                imageHtml = `<div class="figure-image-placeholder">${createInitials(figure.name)}</div>`;
+            }
+
+            // Determine status formatting
+            const statusClass = getStatusClass(figure.status);
+            const statusText = figure.status ? figure.status.toUpperCase() : 'UNKNOWN';
+
+            // Handle extra info (like dates of death, location)
+            let extraInfoHtml = '';
+            if (figure.date_of_death) {
+                extraInfoHtml += `<div class="extra-info">Date of Death: ${figure.date_of_death}</div>`;
+            }
+            if (figure.location) {
+                extraInfoHtml += `<div class="extra-info">Location: ${figure.location}</div>`;
+            }
+
+            return `
+        <div class="figure-card">
+          <div class="card-header">
+            ${imageHtml}
+            <div class="figure-info">
+              <div class="figure-name" title="${figure.name}">${figure.name}</div>
+              <div class="figure-role">${figure.role || 'Unknown Role'}</div>
+              <div class="status-badge ${statusClass}">
+                <div class="status-dot"></div>
+                ${statusText}
+              </div>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="figure-sig">
+              <span class="figure-sig-label">Significance / Status update</span>
+              ${figure.significance || 'No additional information available.'}
+            </div>
+            ${extraInfoHtml}
+            <div class="social-links">
+              ${createSocialLinksHTML(figure.social_media)}
+            </div>
+          </div>
+        </div>
+      `;
+        }
+
+        function renderDashboardContentOnly(data) {
+            const container = document.getElementById('sides-container');
+            let html = '';
+
+            if (data.sides && Object.keys(data.sides).length > 0) {
+                for (const [sideKey, sideData] of Object.entries(data.sides)) {
+                    const isFlatList = Array.isArray(sideData);
+
+                    html += `
+            <div class="side-section">
+              <div class="side-header">
+                <h3 class="side-title">${formatSideName(sideKey)}</h3>
+              </div>
+          `;
+
+                    if (isFlatList) {
+                        html += `<div class="figures-grid">`;
+                        sideData.forEach(figure => {
+                            html += createFigureCard(figure);
+                        });
+                        html += `</div>`;
+                    } else {
+                        for (const [categoryKey, categoryData] of Object.entries(sideData)) {
+                            if (categoryKey === 'description') {
+                                html += `<p style="color: var(--gdim); font-size: 11px; margin-bottom: 20px; font-style: italic;">${categoryData}</p>`;
+                                continue;
+                            }
+
+                            if (Array.isArray(categoryData) && categoryData.length > 0) {
+                                html += `
+                  <div class="category-section">
+                    <h4 class="category-title">${formatCategoryName(categoryKey)}</h4>
+                    <div class="figures-grid">
+                `;
+                                categoryData.forEach(figure => {
+                                    html += createFigureCard(figure);
+                                });
+                                html += `
+                    </div>
+                  </div>
+                `;
+                            }
+                        }
+                    }
+                    html += `</div>`;
+                }
+            } else {
+                html = '<div style="color: var(--gdim); text-align: center; padding: 60px 20px; font-size: 14px; letter-spacing: 2px;">NO FIGURES FOUND MATCHING CRITERIA</div>';
+            }
+
+            container.innerHTML = html;
+        }
+
+        function renderDashboard(data) {
+            // Update metadata
+            if (data.metadata) {
+                document.getElementById('page-title').textContent = data.metadata.title || 'Key Figures Database';
+                document.getElementById('meta-updated').textContent = data.metadata.last_updated || 'UNKNOWN';
+                document.getElementById('meta-start').textContent = data.metadata.conflict_start_date || 'UNKNOWN';
+            }
+
+            renderDashboardContentOnly(data);
+
+            // Hide loading, show content
+            document.getElementById('loading').style.display = 'none';
+            document.getElementById('dashboard-content').style.display = 'block';
+        }
+    </script>
+</body>
+
+</html>

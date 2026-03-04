@@ -1,0 +1,43 @@
+remote: error: GH013: Repository rule violations found for refs/heads/main.        
+remote: 
+remote: - GITHUB PUSH PROTECTION        
+remote:   —————————————————————————————————————————        
+remote:     Resolve the following violations before pushing again        
+remote: 
+remote:     - Push cannot contain secrets        
+remote: 
+remote:             
+remote:      (?) Learn how to resolve a blocked push        
+remote:      https://docs.github.com/code-security/secret-scanning/working-with-secret-scanning-and-push-protection/working-with-push-protection-from-the-command-line#resolving-a-blocked-push        
+remote:             
+remote:             
+remote:       —— xAI API Key ———————————————————————————————————————        
+remote:        locations:        
+remote:          - commit: f8b28fd5106de8cbfcd40593ea9a675106fc19e2        
+remote:            path: python_backend/.env:2        
+remote:             
+remote:        (?) To push, remove secret from commit(s) or follow this URL to allow the secret.        
+remote:        https://github.com/krybaby7/osint-map/security/secret-scanning/unblock-secret/3AUguTMDyL5Fv7Ly2jHCPpjM9aF        
+remote:             
+remote:             
+remote:       —— Perplexity API Key ————————————————————————————————        
+remote:        locations:        
+remote:          - commit: f8b28fd5106de8cbfcd40593ea9a675106fc19e2        
+remote:            path: osint-map.html:1343        
+remote:          - commit: f8b28fd5106de8cbfcd40593ea9a675106fc19e2        
+remote:            path: osint-map.html:1614        
+remote:          - commit: f8b28fd5106de8cbfcd40593ea9a675106fc19e2        
+remote:            path: osint-map.html:1722        
+remote:          - commit: f8b28fd5106de8cbfcd40593ea9a675106fc19e2        
+remote:            path: osint-map.html:2024        
+remote:          - commit: f8b28fd5106de8cbfcd40593ea9a675106fc19e2        
+remote:            path: python_backend/.env:1        
+remote:             
+remote:        (?) To push, remove secret from commit(s) or follow this URL to allow the secret.        
+remote:        https://github.com/krybaby7/osint-map/security/secret-scanning/unblock-secret/3AUguYUA6PBB9uT3imk11FuJyc2        
+remote:             
+remote: 
+remote: 
+To https://github.com/krybaby7/osint-map.git
+ ! [remote rejected] main -> main (push declined due to repository rule violations)
+error: failed to push some refs to 'https://github.com/krybaby7/osint-map.git'

@@ -1,0 +1,899 @@
+{
+  "metadata": {
+    "title": "Key Figures in the Iran-USA-Israel Regional War (2026)",
+    "description": "Comprehensive list of individuals involved in or affected by the 2026 Iran-USA-Israel conflict, organized by side and category.",
+    "conflict_start_date": "2026-02-28",
+    "us_operation_codename": "Operation Epic Fury",
+    "israel_operation_codename": "Operation Roaring Lion",
+    "iran_operation_codename": "Operation True Promise IV",
+    "last_updated": "2026-03-03"
+  },
+  "sides": {
+    "united_states": {
+      "political_leadership": [
+        {
+          "name": "Donald Trump",
+          "role": "President of the United States",
+          "status": "alive",
+          "significance": "Ordered Operation Epic Fury; declared regime change objective; authorized strike after Iran rejected nuclear deal",
+          "social_media": {
+            "x_twitter": "@realDonaldTrump",
+            "truth_social": "@realDonaldTrump",
+            "instagram": "@realdonaldtrump",
+            "facebook": "DonaldTrump"
+          },
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Donald_Trump_official_portrait.jpg"
+        },
+        {
+          "name": "JD Vance",
+          "role": "Vice President",
+          "status": "alive",
+          "significance": "Chaired White House Situation Room during initial strikes; defended regime change position",
+          "social_media": {
+            "x_twitter": "@JDVance",
+            "instagram": "@jd_vance",
+            "facebook": "JDVance"
+          },
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/11/J.D._Vance_official_portrait_%28cropped%29.jpg"
+        },
+        {
+          "name": "Marco Rubio",
+          "role": "Secretary of State",
+          "status": "alive",
+          "significance": "Briefed Congress before strikes; planned Israel trip as potential deception; notified Democratic leaders",
+          "social_media": {
+            "x_twitter": "@SecRubio",
+            "instagram": "@marcorubio",
+            "facebook": "marcorubio"
+          },
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Sen._Marco_Rubio_official_portrait%2C_118th_Congress.jpg"
+        },
+        {
+          "name": "Pete Hegseth",
+          "role": "Secretary of War (Defense)",
+          "status": "alive",
+          "significance": "Led Pentagon briefings; defined laser-focused mission goals; dismissed civilian casualty concerns",
+          "social_media": {
+            "x_twitter": "@PeteHegseth",
+            "instagram": "@petehegseth"
+          },
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Secretary_of_Defense_Peter_B._Hegseth.jpg"
+        },
+        {
+          "name": "Tulsi Gabbard",
+          "role": "Director of National Intelligence",
+          "status": "alive",
+          "significance": "Present in White House Situation Room during initial strikes",
+          "social_media": {
+            "x_twitter": "@TulsiGabbard",
+            "instagram": "@tulsi",
+            "facebook": "TulsiGabbard"
+          },
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Tulsi_Gabbard%2C_official_portrait%2C_113th_Congress.jpg"
+        },
+        {
+          "name": "Scott Bessent",
+          "role": "Treasury Secretary",
+          "status": "alive",
+          "significance": "Present in Situation Room; claimed Washington engineered dollar shortage in Iran to cause protests",
+          "social_media": {
+            "note": "No known personal social media accounts"
+          },
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Scott_Bessent_official_photo.jpg"
+        },
+        {
+          "name": "Chris Wright",
+          "role": "Energy Secretary",
+          "status": "alive",
+          "significance": "Present in White House Situation Room during initial strikes",
+          "social_media": {
+            "note": "No known personal social media accounts"
+          },
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Secretary_of_Energy_Chris_Wright.jpg"
+        }
+      ],
+      "military_leadership": [
+        {
+          "name": "Gen. Dan Caine",
+          "role": "Chairman of the Joint Chiefs of Staff",
+          "status": "alive",
+          "significance": "Top military advisor to Trump; provided operational details at Pentagon briefings; initially warned of risks but supported operation",
+          "social_media": {
+            "note": "No personal social media. Active-duty military leaders typically do not maintain personal accounts."
+          },
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Gen._Dan_Caine.jpg"
+        },
+        {
+          "name": "Adm. Brad Cooper",
+          "role": "Commander, US CENTCOM",
+          "status": "alive",
+          "significance": "Leading operational command of US forces in Middle East theater; was not directly briefing Trump pre-strike",
+          "social_media": {
+            "note": "No known personal social media accounts"
+          },
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/VADM_Brad_Cooper.jpg"
+        }
+      ],
+      "diplomatic_envoys": [
+        {
+          "name": "Steve Witkoff",
+          "role": "Special Envoy for the Middle East",
+          "status": "alive",
+          "significance": "Led US side of nuclear negotiations with Iran in Oman and Geneva; blamed Iran for deal failure",
+          "social_media": {
+            "note": "No known personal social media accounts"
+          },
+          "image_url": null
+        },
+        {
+          "name": "Jared Kushner",
+          "role": "Senior Advisor / Negotiator",
+          "status": "alive",
+          "significance": "Participated in Geneva nuclear talks alongside Witkoff; told Trump a deal would be difficult if not impossible",
+          "social_media": {
+            "x_twitter": "@JaredKushner",
+            "instagram": "@jaredkushner"
+          },
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Jared_Kushner_official_portrait_%28cropped%29.jpg"
+        },
+        {
+          "name": "Mike Huckabee",
+          "role": "US Ambassador to Israel",
+          "status": "alive",
+          "significance": "Encouraged US citizens in Israel to take protective action during Iranian retaliation",
+          "social_media": {
+            "x_twitter": "@GovMikeHuckabee",
+            "instagram": "@mikehuckabee",
+            "facebook": "mikehuckabee"
+          },
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Mike_Huckabee_by_Gage_Skidmore_3.jpg"
+        }
+      ],
+      "commentators_and_allies": [
+        {
+          "name": "Keith Kellogg",
+          "role": "Retired Lt. Gen.; former Special Envoy for Ukraine",
+          "status": "alive",
+          "significance": "Publicly praised the operation; attended Iranian opposition events; advocated maximum pressure on Iran",
+          "social_media": {
+            "x_twitter": "@KeithKellogg"
+          },
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Keith_Kellogg_official_photo.jpg"
+        }
+      ]
+    },
+    "israel": {
+      "political_leadership": [
+        {
+          "name": "Benjamin Netanyahu",
+          "role": "Prime Minister",
+          "status": "alive",
+          "significance": "Lobbied Trump for military intervention; declared operation to remove existential threat; called on Iranians to revolt",
+          "social_media": {
+            "x_twitter": "@netanyahu",
+            "x_official": "@IsraeliPM",
+            "instagram": "@netanyahu",
+            "facebook": "Netanyahu",
+            "telegram": "t.me/bnetanyahu"
+          },
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Benjamin_Netanyahu_2023.jpg"
+        },
+        {
+          "name": "Israel Katz",
+          "role": "Defense Minister",
+          "status": "alive",
+          "significance": "Confirmed Israeli attack; labeled strikes pre-emptive; authorized ground invasion of Lebanon",
+          "social_media": {
+            "x_twitter": "@Israel_katz",
+            "facebook": "Israel.Katz.IL"
+          },
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Israel_Katz_2024.jpg"
+        },
+        {
+          "name": "Gideon Sa'ar",
+          "role": "Foreign Minister",
+          "status": "alive",
+          "significance": "Supported military action against Iran",
+          "social_media": {
+            "x_twitter": "@GideonSaar",
+            "facebook": "GideonSaar"
+          },
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Gideon_Sa%27ar_2024.jpg"
+        }
+      ],
+      "military_leadership": [
+        {
+          "name": "Lt. Gen. Eyal Zamir",
+          "role": "IDF Chief of Staff",
+          "status": "alive",
+          "significance": "Replaced Herzi Halevi; assessed operations with Defense Minister Katz",
+          "social_media": {
+            "note": "No known personal social media accounts"
+          },
+          "image_url": null
+        },
+        {
+          "name": "Brig. Gen. Effie Defrin",
+          "role": "IDF Spokesperson",
+          "status": "alive",
+          "significance": "Public statements about potential ground operations in Lebanon",
+          "social_media": {
+            "note": "Communicates via official IDF channels (@IDF on X)"
+          },
+          "image_url": null
+        }
+      ],
+      "opposition_figures": [
+        {
+          "name": "Yair Lapid",
+          "role": "Opposition Leader (Yesh Atid)",
+          "status": "alive",
+          "significance": "Centrist opposition who aligned with Netanyahu's Iran approach",
+          "social_media": {
+            "x_twitter": "@yaborairlapid",
+            "instagram": "@yaborairlapid",
+            "facebook": "YairLapid"
+          },
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Yair_Lapid_2022.jpg"
+        },
+        {
+          "name": "Naftali Bennett",
+          "role": "Former Prime Minister",
+          "status": "alive",
+          "significance": "Right-wing former PM who supported Iran strikes; claimed Turkey is the new Iran",
+          "social_media": {
+            "x_twitter": "@naftalibennett",
+            "instagram": "@naftalibennett",
+            "facebook": "NaftaliBennett"
+          },
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Naftali_Bennett_2022.jpg"
+        },
+        {
+          "name": "Yair Golan",
+          "role": "Leader of the Democrats (center-left)",
+          "status": "alive",
+          "significance": "Previously criticized violence against Palestinians but fully backed military efforts against Iran",
+          "social_media": {
+            "x_twitter": "@YairGolan1"
+          },
+          "image_url": null
+        }
+      ]
+    },
+    "iran_regime": {
+      "killed_leaders": [
+        {
+          "name": "Ali Khamenei",
+          "role": "Supreme Leader of Iran",
+          "status": "killed",
+          "date_of_death": "2026-02-28",
+          "significance": "Ruled Iran since 1989; killed in Israeli airstrike on compound in Tehran; longest-serving head of state in Middle East",
+          "social_media": {
+            "x_twitter": "@khamenei_ir (now inactive; verification removed pre-death; parody accounts exist)"
+          },
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Ali_Khamenei_crop.jpg"
+        },
+        {
+          "name": "Ali Shamkhani",
+          "role": "Secretary of the Supreme National Security Council",
+          "status": "killed",
+          "date_of_death": "2026-02-28",
+          "significance": "Key security figure; oversaw military operations during wartime; killed alongside Khamenei",
+          "social_media": {
+            "note": "No known personal social media"
+          },
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Ali_Shamkhani.jpg"
+        },
+        {
+          "name": "Mohammad Pakpour",
+          "role": "Commander-in-Chief of the IRGC",
+          "status": "killed",
+          "date_of_death": "2026-02-28",
+          "significance": "Appointed IRGC commander less than a year prior; Iran-Iraq War veteran; killed in Israeli strikes",
+          "social_media": {
+            "note": "No known personal social media"
+          },
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Mohammad_Pakpour.jpg"
+        },
+        {
+          "name": "Aziz Nasirzadeh",
+          "role": "Minister of Defense",
+          "status": "killed",
+          "date_of_death": "2026-02-28",
+          "significance": "Previously warned Iran would retaliate against US bases; survived reported death during June 2025 strikes",
+          "social_media": {
+            "note": "No known personal social media"
+          },
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Aziz_Nasirzadeh.jpg"
+        },
+        {
+          "name": "Abdolrahim Mousavi",
+          "role": "Chief of Staff of Iran's Armed Forces",
+          "status": "killed",
+          "date_of_death": "2026-02-28",
+          "significance": "Instrumental in advancing Iran's ballistic missile and drone programs",
+          "social_media": {
+            "note": "No known personal social media"
+          },
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Abdolrahim_Mousavi.jpg"
+        },
+        {
+          "name": "Gholam Ali Rashid",
+          "role": "Head of Khatam al-Anbia Central Headquarters",
+          "status": "killed",
+          "date_of_death": "2026-02-28",
+          "significance": "Led Iran's key strategic military command body",
+          "social_media": {
+            "note": "No known personal social media"
+          },
+          "image_url": null
+        },
+        {
+          "name": "Amir Ali Hajizadeh",
+          "role": "Head of IRGC Aerospace Force",
+          "status": "killed",
+          "date_of_death": "2026-02-28",
+          "significance": "Behind Iran's expanding drone capabilities; key figure in missile programs",
+          "social_media": {
+            "note": "No known personal social media"
+          },
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Amir_Ali_Hajizadeh.jpg"
+        },
+        {
+          "name": "Gholam-Reza Rezaeian",
+          "role": "Intelligence Chief",
+          "status": "killed",
+          "date_of_death": "2026-02-28",
+          "significance": "Senior intelligence official killed in initial strikes",
+          "social_media": {
+            "note": "No known personal social media"
+          },
+          "image_url": null
+        },
+        {
+          "name": "Mohammad Shirazi",
+          "role": "Head of Military Office of the Supreme Leader",
+          "status": "killed",
+          "date_of_death": "2026-02-28",
+          "significance": "Key figure in military-leadership coordination",
+          "social_media": {
+            "note": "No known personal social media"
+          },
+          "image_url": null
+        },
+        {
+          "name": "Daoud Alizadeh",
+          "role": "Commander of Quds Force Lebanon Branch",
+          "status": "killed",
+          "date_of_death": "2026-03-03",
+          "significance": "Killed by IDF in Tehran; oversaw Quds Force operations in Lebanon",
+          "social_media": {
+            "note": "No known personal social media"
+          },
+          "image_url": null
+        }
+      ],
+      "surviving_leaders": [
+        {
+          "name": "Masoud Pezeshkian",
+          "role": "President of Iran; Interim Leadership Council member",
+          "status": "alive",
+          "significance": "Survived strikes; urged supporters to gather at mosques; described himself as a doctor not a politician",
+          "social_media": {
+            "x_twitter": "@drpezeshkian",
+            "instagram": "@drpezeshkian"
+          },
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Masoud_Pezeshkian_%282024%29.jpg"
+        },
+        {
+          "name": "Abbas Araghchi",
+          "role": "Foreign Minister of Iran",
+          "status": "alive",
+          "significance": "Led Iranian negotiating team in Geneva; declared attack an act of war; downplayed leadership losses",
+          "social_media": {
+            "x_twitter": "@araghchi",
+            "instagram": "@araghchi",
+            "telegram": "t.me/s_a_araghchi"
+          },
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Abbas_Araghchi_2024.jpg"
+        },
+        {
+          "name": "Ali Larijani",
+          "role": "SNSC Secretary; de facto acting leader",
+          "status": "alive",
+          "significance": "Announced Interim Leadership Council; reportedly appointed successor by Khamenei 6 days before death; coordinating with Russia",
+          "social_media": {
+            "note": "X verification removed; parody accounts exist. No confirmed active personal social media."
+          },
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Ali_Larijani.jpg"
+        },
+        {
+          "name": "Gholam-Hossein Mohseni-Eje'i",
+          "role": "Chief Justice; Interim Leadership Council member",
+          "status": "alive",
+          "significance": "Named by Khamenei as potential successor; pledged continuity in leadership",
+          "social_media": {
+            "note": "X verification removed. No confirmed personal social media."
+          },
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Mohseni-Eje%27i.jpg"
+        },
+        {
+          "name": "Mohammad Bagher Ghalibaf",
+          "role": "Speaker of Parliament; de facto deputy armed forces commander",
+          "status": "alive",
+          "significance": "Key successor candidate; reportedly took Khamenei's responsibilities during 2025 war",
+          "social_media": {
+            "x_twitter": "@Ghalibaf_ir (verification removed)"
+          },
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Mohammad_Bagher_Ghalibaf.jpg"
+        },
+        {
+          "name": "Alireza Arafi",
+          "role": "Guardian Council member; Interim Leadership Council member",
+          "status": "alive",
+          "significance": "Nominated as Interim Supreme Leader on Feb 28; key cleric in transition",
+          "social_media": {
+            "note": "No known personal social media"
+          },
+          "image_url": null
+        },
+        {
+          "name": "Ahmad Vahidi",
+          "role": "Interior Minister",
+          "status": "alive",
+          "significance": "Key surviving government minister",
+          "social_media": {
+            "note": "No known personal social media"
+          },
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Ahmad_Vahidi.jpg"
+        },
+        {
+          "name": "Amir Hatami",
+          "role": "Commander-in-Chief of the Iranian Army",
+          "status": "alive",
+          "significance": "Confirmed unharmed by Iranian state media",
+          "social_media": {
+            "note": "No known personal social media"
+          },
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Amir_Hatami_2018.jpg"
+        },
+        {
+          "name": "Alireza Tangsiri",
+          "role": "IRGC Navy Commander",
+          "status": "alive",
+          "significance": "Key surviving IRGC commander; navy under heavy US attack",
+          "social_media": {
+            "note": "No known personal social media"
+          },
+          "image_url": null
+        }
+      ],
+      "succession_candidates": [
+        {
+          "name": "Mojtaba Khamenei",
+          "role": "Son of Ali Khamenei; potential supreme leader candidate",
+          "status": "alive (unconfirmed location)",
+          "significance": "Reportedly quit seminary to succeed father; IRGC may prefer quick appointment",
+          "social_media": {
+            "note": "No known social media accounts"
+          },
+          "image_url": null
+        },
+        {
+          "name": "Hassan Khomeini",
+          "role": "Grandson of Ruhollah Khomeini; potential successor",
+          "status": "alive",
+          "significance": "One of three clerics Khamenei named as potential successor; caretaker of Khomeini mausoleum",
+          "social_media": {
+            "note": "No known social media accounts"
+          },
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Hassan_Khomeini.jpg"
+        },
+        {
+          "name": "Sadiq Larijani",
+          "role": "Chairman of Expediency Council; former Chief Justice",
+          "status": "alive",
+          "significance": "Brother of Ali Larijani; potential supreme leader candidate",
+          "social_media": {
+            "note": "No known social media accounts"
+          },
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Sadeq_Larijani.jpg"
+        }
+      ]
+    },
+    "iran_aligned_proxies": {
+      "hezbollah_lebanon": [
+        {
+          "name": "Naim Qassem",
+          "role": "Secretary General of Hezbollah",
+          "status": "alive (targeted by Israel)",
+          "significance": "Mourned Khamenei martyrdom; vowed continued jihad; Hezbollah entered war by attacking Israel on March 2",
+          "social_media": {
+            "note": "No personal social media; communicates via Hezbollah media (Al-Manar)"
+          },
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Naim_Qassem.jpg"
+        },
+        {
+          "name": "Mohammad Raad",
+          "role": "Hezbollah Political Leader / Lebanese MP",
+          "status": "reportedly killed",
+          "significance": "Reportedly killed in Israeli airstrike per Saudi media Al Hadath",
+          "social_media": {
+            "note": "No known personal social media"
+          },
+          "image_url": null
+        },
+        {
+          "name": "Hussein Makled",
+          "role": "Head of Hezbollah Intelligence",
+          "status": "killed",
+          "date_of_death": "2026-03-02",
+          "significance": "Killed by IDF in strikes on Beirut and Beqaa Valley",
+          "social_media": {
+            "note": "No known social media"
+          },
+          "image_url": null
+        }
+      ],
+      "houthis_yemen": [
+        {
+          "name": "Abdul-Malik al-Houthi",
+          "role": "Leader of Ansar Allah (Houthis)",
+          "status": "alive",
+          "significance": "Accused US and Israel of targeting Khamenei; most resilient Iranian proxy; has not yet retaliated as of March 3",
+          "social_media": {
+            "note": "No personal social media; communicates via Houthi-affiliated media and Al Masirah TV"
+          },
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Abdul-Malik_al-Houthi.jpg"
+        }
+      ],
+      "iraqi_militias": [
+        {
+          "name": "Guardians of the Blood Brigade",
+          "role": "Pro-Iran Iraqi militia (group, not individual)",
+          "status": "active",
+          "significance": "Claimed drone attacks on US Victory Base near Baghdad; claimed retaliation for Khamenei assassination",
+          "social_media": {
+            "note": "Operates via Telegram channels"
+          },
+          "image_url": null
+        },
+        {
+          "name": "Abu Hamza Rami",
+          "role": "Palestinian Islamic Jihad Commander in Lebanon",
+          "status": "killed",
+          "date_of_death": "2026-03-02",
+          "significance": "Killed by IDF in Beirut strikes",
+          "social_media": {
+            "note": "No known social media"
+          },
+          "image_url": null
+        }
+      ]
+    },
+    "iranian_opposition_in_exile": [
+      {
+        "name": "Reza Pahlavi",
+        "role": "Exiled Crown Prince of Iran; pro-democracy opposition leader",
+        "status": "alive",
+        "location": "United States (Washington DC area)",
+        "significance": "Most prominent opposition figure; called on Iranians to seize city centers; positioning as transitional leader; Trump expressed doubts",
+        "social_media": {
+          "x_twitter": "@PahlaviReza",
+          "instagram": "@pahlavireza",
+          "facebook": "PahlaviReza",
+          "youtube": "Reza Pahlavi"
+        },
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Reza_Pahlavi%2C_Crown_Prince_of_Iran.jpg"
+      },
+      {
+        "name": "Maryam Rajavi",
+        "role": "Leader of MEK / NCRI",
+        "status": "alive",
+        "location": "Paris, France",
+        "significance": "De facto leader of NCRI; rival to Pahlavi for opposition leadership; long history of armed resistance",
+        "social_media": {
+          "x_twitter": "@Maryam_Rajavi",
+          "instagram": "@maryam_rajavi",
+          "facebook": "OfficialMaryamRajavi"
+        },
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Maryam_Rajavi.jpg"
+      }
+    ],
+    "gulf_states_involved": {
+      "saudi_arabia": [
+        {
+          "name": "Mohammed bin Salman (MBS)",
+          "role": "Crown Prince and Prime Minister of Saudi Arabia",
+          "status": "alive",
+          "significance": "Reportedly lobbied Trump repeatedly to strike Iran; vowed military force against Iranian incursions; Riyadh became evacuation hub",
+          "social_media": {
+            "note": "No known personal social media accounts. Communicates via Saudi state media."
+          },
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Crown_Prince_Mohammad_bin_Salman_Al_Saud_-_2022.jpg"
+        },
+        {
+          "name": "Khalid bin Salman",
+          "role": "Saudi Minister of Defense",
+          "status": "alive",
+          "significance": "Warned US officials about risks of not attacking Iran",
+          "social_media": {
+            "x_twitter": "@KBSalsaud"
+          },
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Khalid_bin_Salman.jpg"
+        }
+      ],
+      "qatar": [
+        {
+          "name": "Majed al-Ansari",
+          "role": "Qatari Foreign Ministry Spokesperson",
+          "status": "alive",
+          "significance": "Stated contact with Tehran is nonexistent; warned attacks cannot go unanswered",
+          "social_media": {
+            "x_twitter": "@M_Alansari1"
+          },
+          "image_url": null
+        },
+        {
+          "name": "Hamad bin Jassim Al Thani",
+          "role": "Former Prime Minister of Qatar",
+          "status": "alive",
+          "significance": "Warned against GCC clash; said both sides would exhaust their resources",
+          "social_media": {
+            "x_twitter": "@hamadjthani"
+          },
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Hamad_bin_Jassim_bin_Jaber_Al_Thani.jpg"
+        }
+      ],
+      "uae": [
+        {
+          "name": "Mohammed bin Zayed Al Nahyan",
+          "role": "President of the UAE",
+          "status": "alive",
+          "significance": "UAE struck by Iranian missiles; Dubai severely impacted; closed embassy in Tehran",
+          "social_media": {
+            "x_twitter": "@MohamedBinZayed",
+            "instagram": "@mohamedbinzayed"
+          },
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Crown_Prince_of_Abu_Dhabi_Mohammed_bin_Zayed.jpg"
+        }
+      ],
+      "iraq": [
+        {
+          "name": "Fuad Hussein",
+          "role": "Iraqi Foreign Minister",
+          "status": "alive",
+          "significance": "Lamented Iraq is powerless in the crossfire between Iran and US-Israel",
+          "social_media": {
+            "x_twitter": "@FuadHussein"
+          },
+          "image_url": null
+        }
+      ],
+      "lebanon": [
+        {
+          "name": "Youssef Ragi",
+          "role": "Lebanese Foreign Minister",
+          "status": "alive",
+          "significance": "Banned Hezbollah weapons; Lebanon caught between IDF and Hezbollah",
+          "social_media": {
+            "note": "No known personal social media"
+          },
+          "image_url": null
+        }
+      ]
+    },
+    "mediators_and_neutral_parties": [
+      {
+        "name": "Badr bin Hamad Al Busaidi",
+        "role": "Foreign Minister of Oman",
+        "status": "alive",
+        "significance": "Key mediator between US and Iran; announced breakthrough before strikes; said he was dismayed by attack",
+        "social_media": {
+          "note": "No known personal social media accounts"
+        },
+        "image_url": null
+      },
+      {
+        "name": "Recep Tayyip Erdogan",
+        "role": "President of Turkey",
+        "status": "alive",
+        "significance": "Offered condolences for Khamenei death; warned external intervention poses risks; planning for refugees along border",
+        "social_media": {
+          "x_twitter": "@RTErdogan",
+          "instagram": "@rterdogan",
+          "facebook": "RTErdogan"
+        },
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/70/Recep_Tayyip_Erdo%C4%9Fan_%282023%29.jpg"
+      },
+      {
+        "name": "Hakan Fidan",
+        "role": "Foreign Minister of Turkey",
+        "status": "alive",
+        "significance": "Phone diplomacy since strikes began; stressed events began with Israel and the US attacking Iran",
+        "social_media": {
+          "x_twitter": "@HakanFidan"
+        },
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Hakan_Fidan.jpg"
+      },
+      {
+        "name": "Abdel Fattah el-Sisi",
+        "role": "President of Egypt",
+        "status": "alive",
+        "significance": "Warned of wider regional conflict; stressed diplomatic solutions for Iran nuclear file; Egypt closed airspace",
+        "social_media": {
+          "x_twitter": "@AlsijaborsiOfficial",
+          "facebook": "SyAbdFatAhElSisi"
+        },
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/33/AbdelFattah_Elsisi.jpg"
+      },
+      {
+        "name": "Rafael Mariano Grossi",
+        "role": "Director General of the IAEA",
+        "status": "alive",
+        "significance": "Confirmed no nuclear facilities directly hit; stated IAEA could not confirm Iran program exclusively peaceful",
+        "social_media": {
+          "x_twitter": "@RafaelMGrossi"
+        },
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Rafael_Mariano_Grossi.jpg"
+      },
+      {
+        "name": "Keir Starmer",
+        "role": "Prime Minister of the United Kingdom",
+        "status": "alive",
+        "significance": "Allowed US to use British bases for defensive strikes; UK base at Akrotiri Cyprus struck by Iranian drones",
+        "social_media": {
+          "x_twitter": "@Keir_Starmer",
+          "instagram": "@keirstarmer",
+          "facebook": "KeirStarmerLabour"
+        },
+        "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Official_portrait_of_Keir_Starmer.jpg"
+      },
+      {
+        "name": "Masoud Barzani",
+        "role": "Leader of Kurdistan Region, Iraq",
+        "status": "alive",
+        "significance": "Spoke with Trump; Kurdistan hit by both Iranian and US-aligned strikes",
+        "social_media": {
+          "x_twitter": "@masaboroud_barzani"
+        },
+        "image_url": null
+      }
+    ],
+    "notable_expats_and_celebrities_in_region": {
+      "description": "Famous individuals known to be living in or stranded in the Gulf/Middle East region. Useful for tracking whether they fled home.",
+      "dubai_abu_dhabi_uae": [
+        {
+          "name": "Nargis Fakhri",
+          "role": "Actress (American-Pakistani, Bollywood)",
+          "location": "Abu Dhabi, UAE",
+          "status": "stranded but safe",
+          "significance": "Shared anxiety about conflict zone on Instagram",
+          "social_media": {
+            "instagram": "@nargisfakhri",
+            "x_twitter": "@NargisFakhri"
+          },
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Nargis_Fakhri_2017.jpg"
+        },
+        {
+          "name": "Esha Gupta",
+          "role": "Actress (Indian, Bollywood)",
+          "location": "Abu Dhabi, UAE",
+          "status": "stranded but safe",
+          "significance": "Posted: Times are scary, very tough",
+          "social_media": {
+            "instagram": "@aboreshagupta"
+          },
+          "image_url": null
+        },
+        {
+          "name": "Sonal Chauhan",
+          "role": "Actress (Indian)",
+          "location": "Dubai, UAE",
+          "status": "stranded; appealed to PM Modi for help",
+          "social_media": {
+            "instagram": "@sonalchauhan"
+          },
+          "image_url": null
+        },
+        {
+          "name": "PV Sindhu",
+          "role": "Badminton Star (Indian Olympic medalist)",
+          "location": "Dubai Airport (in transit)",
+          "status": "stranded; shifted to hotel",
+          "significance": "Traveling for All England Open; stuck at Dubai airport",
+          "social_media": {
+            "instagram": "@pvsindhu1",
+            "x_twitter": "@Pvsindhu1"
+          },
+          "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/71/P._V._Sindhu.jpg"
+        },
+        {
+          "name": "Ajith Kumar",
+          "role": "Actor (Indian, Tamil cinema)",
+          "location": "Dubai, UAE",
+          "status": "reportedly stranded",
+          "social_media": {
+            "note": "Famously avoids social media; no known accounts"
+          },
+          "image_url": null
+        },
+        {
+          "name": "Kate Ferdinand",
+          "role": "TV Personality (British); wife of Rio Ferdinand",
+          "location": "Dubai, UAE",
+          "status": "stranded; sheltering in basement",
+          "significance": "Shared very frightening night with 1.4M Instagram followers",
+          "social_media": {
+            "instagram": "@kaborateferdaborinand"
+          },
+          "image_url": null
+        },
+        {
+          "name": "Petra Ecclestone",
+          "role": "Model / F1 Heiress (British)",
+          "location": "Dubai, UAE",
+          "status": "stranded; recently relocated to Dubai",
+          "significance": "Described one of the worst nights of her life",
+          "social_media": {
+            "instagram": "@petraecclestone"
+          },
+          "image_url": null
+        },
+        {
+          "name": "Vicky Pattison",
+          "role": "Reality TV Star (British)",
+          "location": "Dubai, UAE (holiday)",
+          "status": "stranded; flight to Sydney cancelled",
+          "social_media": {
+            "instagram": "@vickypattison",
+            "x_twitter": "@VickyPattison"
+          },
+          "image_url": null
+        },
+        {
+          "name": "Jonny Bairstow",
+          "role": "Professional Cricketer (English)",
+          "location": "Dubai, UAE",
+          "status": "stranded; requested help via social media",
+          "social_media": {
+            "x_twitter": "@JBairstow21",
+            "instagram": "@jbairstow21"
+          },
+          "image_url": null
+        },
+        {
+          "name": "Jamelia",
+          "role": "Singer (British)",
+          "location": "Dubai, UAE (resident)",
+          "status": "safe; reassured 141K Instagram followers",
+          "social_media": {
+            "instagram": "@jamelia"
+          },
+          "image_url": null
+        },
+        {
+          "name": "Laura Anderson",
+          "role": "Reality TV Star (British, Love Island)",
+          "location": "Dubai, UAE",
+          "status": "stranded with daughter",
+          "social_media": {
+            "instagram": "@lauraanderson1x"
+          },
+          "image_url": null
+        },
+        {
+          "name": "Luisa Zissman",
+          "role": "TV Personality (British, The Apprentice)",
+          "location": "Dubai, UAE (moved Dec 2025)",
+          "status": "sheltering with family",
+          "social_media": {
+            "instagram": "@luisazissman",
+            "x_twitter": "@LuisaZissman"
+          },
+          "image_url": null
+        }
+      ]
+    }
+  }
+}
