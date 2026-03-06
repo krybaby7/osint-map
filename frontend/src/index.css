@@ -1,0 +1,111 @@
+:root {
+  --bg: #060d08;
+  --bg-panel: rgba(6, 13, 8, 0.92);
+  --bg-card: #0a120c;
+  --green: #00ff88;
+  --fg: #e0ffe8;
+  --gdim: #00ff8860;
+  --gdimmer: #00ff8830;
+  --gfaint: #00ff8815;
+  --red: #ff3366;
+  --orange: #f97316;
+  --blue: #3b82f6;
+  --purple: #8b5cf6;
+  --cyan: #06b6d4;
+  --brd: rgba(0, 255, 136, 0.12);
+
+  --status-confirmed: #22c55e;
+  --status-developing: #eab308;
+  --status-disputed: #f97316;
+  --status-unverified: #ef4444;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'JetBrains Mono', 'SF Mono', 'Fira Code', 'Share Tech Mono', monospace;
+  background: var(--bg);
+  color: var(--green);
+  overflow: hidden;
+  min-height: 100vh;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--gdim);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--green);
+}
+
+.glow-text {
+  text-shadow: 0 0 10px rgba(0, 255, 136, 0.5);
+}
+
+.panel-header {
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: var(--gdim);
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+/* Leaflet specifics for dark theme */
+.leaflet-container {
+  background: #060d08 !important;
+}
+.leaflet-control-zoom a {
+  background: var(--bg-card) !important;
+  color: var(--green) !important;
+  border-color: var(--brd) !important;
+}
+.leaflet-control-zoom a:hover {
+  background: var(--gfaint) !important;
+}
+
+/* Custom animated map markers */
+.pulse-marker {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pulse-marker-ring {
+  position: absolute;
+  border-radius: 50%;
+  animation: pulse-ring 2s infinite;
+  border-width: 1px;
+  border-style: solid;
+  opacity: 0.3;
+}
+
+@keyframes pulse-ring {
+  0% { transform: scale(1); opacity: 0.4; }
+  100% { transform: scale(2.5); opacity: 0; }
+}
+
+.pulse-marker-core {
+  border-radius: 50%;
+  position: relative;
+  z-index: 2;
+  border-width: 1.5px;
+  border-style: solid;
+}
+
+.pulse-marker.selected .pulse-marker-core {
+  border-width: 3px;
+}

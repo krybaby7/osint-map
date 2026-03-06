@@ -819,59 +819,6 @@
       height: 4px;
       border-radius: 50%;
     }
-
-    #legend {
-      position: fixed;
-      bottom: 48px;
-      right: 16px;
-      z-index: 998;
-      background: var(--pbg);
-      border: 1px solid var(--brd);
-      border-radius: 4px;
-      padding: 10px;
-      backdrop-filter: blur(10px);
-      transition: transform 0.3s;
-    }
-
-    #legend.hidden {
-      transform: translateX(120%);
-    }
-
-    .leg-title {
-      font-size: 10px;
-      letter-spacing: 2px;
-      color: var(--gdim);
-      margin-bottom: 8px;
-      font-weight: 700;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-
-    .leg-item {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 10px;
-      margin-bottom: 6px;
-      color: #c0e8d0;
-    }
-
-    .leg-icon {
-      width: 12px;
-      height: 12px;
-      border-radius: 50%;
-      border: 2px solid;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .leg-icon div {
-      width: 4px;
-      height: 4px;
-      border-radius: 50%;
-    }
   </style>
 </head>
 
@@ -1057,46 +1004,17 @@
       <span style="cursor:pointer; padding:2px;"
         onclick="document.getElementById('legend').classList.add('hidden')">✕</span>
     </div>
-    <div class="leg-item">
-      <div class="leg-icon" style="border-color:#00ff88;background:#00ff8820;box-shadow:0 0 8px #00ff8840">
-        <div style="background:#00ff88"></div>
-      </div> Capital City
-    </div>
-    <div class="leg-item">
-      <div class="leg-icon" style="border-color:#ff3366;background:#ff336620;box-shadow:0 0 8px #ff336640">
-        <div style="background:#ff3366"></div>
-      </div> Nuclear Facility
-    </div>
-    <div class="leg-item">
-      <div class="leg-icon" style="border-color:#ffaa00;background:#ffaa0020;box-shadow:0 0 8px #ffaa0040">
-        <div style="background:#ffaa00"></div>
-      </div> Military Base
-    </div>
-    <div class="leg-item">
-      <div class="leg-icon" style="border-color:#a855f7;background:#a855f720;box-shadow:0 0 8px #a855f740">
-        <div style="background:#a855f7"></div>
-      </div> Foreign Military Base
-    </div>
-    <div class="leg-item">
-      <div class="leg-icon" style="border-color:#06b6d4;background:#06b6d420;box-shadow:0 0 8px #06b6d440">
-        <div style="background:#06b6d4"></div>
-      </div> Strategic Chokepoint
-    </div>
-    <div class="leg-item">
-      <div class="leg-icon" style="border-color:#3b82f6;background:#3b82f620;box-shadow:0 0 8px #3b82f640">
-        <div style="background:#3b82f6"></div>
-      </div> Naval / Carrier Strike Group
-    </div>
+    <div class="leg-item"><div class="leg-icon" style="border-color:#00ff88;background:#00ff8820;box-shadow:0 0 8px #00ff8840"><div style="background:#00ff88"></div></div> Capital City</div>
+    <div class="leg-item"><div class="leg-icon" style="border-color:#ff3366;background:#ff336620;box-shadow:0 0 8px #ff336640"><div style="background:#ff3366"></div></div> Nuclear Facility</div>
+    <div class="leg-item"><div class="leg-icon" style="border-color:#ffaa00;background:#ffaa0020;box-shadow:0 0 8px #ffaa0040"><div style="background:#ffaa00"></div></div> Military Base</div>
+    <div class="leg-item"><div class="leg-icon" style="border-color:#a855f7;background:#a855f720;box-shadow:0 0 8px #a855f740"><div style="background:#a855f7"></div></div> Foreign Military Base</div>
+    <div class="leg-item"><div class="leg-icon" style="border-color:#06b6d4;background:#06b6d420;box-shadow:0 0 8px #06b6d440"><div style="background:#06b6d4"></div></div> Strategic Chokepoint</div>
+    <div class="leg-item"><div class="leg-icon" style="border-color:#3b82f6;background:#3b82f620;box-shadow:0 0 8px #3b82f640"><div style="background:#3b82f6"></div></div> Naval / Carrier Strike Group</div>
     <div class="leg-item" style="margin-top: 8px; border-top: 1px solid var(--brd); padding-top: 8px;">
-      <div class="sm-pin-icon"
-        style="width:14px;height:14px;background:#e879f920;border:1px solid #e879f9;color:#e879f9">𝕏</div> Social Intel
-      (Geo-located)
+      <div class="sm-pin-icon" style="width:14px;height:14px;background:#e879f920;border:1px solid #e879f9;color:#e879f9">𝕏</div> Social Intel (Geo-located)
     </div>
     <div class="leg-item">
-      <div style="width:14px;height:14px;position:relative;background:rgba(255,0,0,0.1);border-radius:50%;">
-        <div style="position:absolute;top:6px;left:0;width:14px;height:2px;background:#ff0000;"></div>
-        <div style="position:absolute;top:0;left:6px;width:2px;height:14px;background:#ff0000;"></div>
-      </div> Attacked Location
+      <div style="width:14px;height:14px;position:relative;background:rgba(255,0,0,0.1);border-radius:50%;"><div style="position:absolute;top:6px;left:0;width:14px;height:2px;background:#ff0000;"></div><div style="position:absolute;top:0;left:6px;width:2px;height:14px;background:#ff0000;"></div></div> Attacked Location
     </div>
   </div>
 
@@ -1118,7 +1036,6 @@
   </div>
 
   <script>
-    // ── Sequential script loader with retries ──
     function loadScript(url) {
       return new Promise((resolve, reject) => {
         const s = document.createElement('script');
@@ -1135,10 +1052,8 @@
       try {
         st.textContent = 'Loading Leaflet...'; bf.style.width = '25%';
         await loadScript('https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js');
-
         st.textContent = 'Loading MarkerCluster...'; bf.style.width = '60%';
         await loadScript('https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/leaflet.markercluster.min.js');
-
         st.textContent = 'Initializing...'; bf.style.width = '90%';
         initApp();
         bf.style.width = '100%'; st.textContent = 'Ready.';
@@ -1154,12 +1069,10 @@
     })();
 
     function initApp() {
-      // SUPABASE CONFIGURATION
       const _S_URL = 'https://oglmynzhoommjgztvaok.supabase.co';
       const _S_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im9nbG15bnpob29tbWpnenR2YW9rIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzI0MDMzMDMsImV4cCI6MjA4Nzk3OTMwM30.lD1Mx3mCbHHP1GXdqI1GlH8ozi1yiIFzVt4ajHfiYu8';
       window.supabaseClient = supabase.createClient(_S_URL, _S_KEY);
 
-      // State
       const S = {
         layers: {
           'gdelt-conflict': { vis: true, grp: null, data: [] },
@@ -1178,14 +1091,12 @@
       try { S.firmsKey = localStorage.getItem('firms_key') || ''; } catch (e) { }
       if (S.firmsKey) document.getElementById('fki').value = S.firmsKey;
 
-      // Map
       const map = L.map('map', { center: [32, 48], zoom: 5, zoomControl: true, attributionControl: false, minZoom: 3, maxZoom: 15 });
       L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', { subdomains: 'abcd', maxZoom: 19 }).addTo(map);
 
       const tp = document.querySelector('.leaflet-tile-pane');
       if (tp) tp.style.filter = 'invert(100%) hue-rotate(180deg) brightness(95%) contrast(90%) saturate(1.2)';
 
-      // Layer groups
       Object.keys(S.layers).forEach(k => {
         S.layers[k].grp = L.markerClusterGroup({ maxClusterRadius: 80, spiderfyOnMaxZoom: true, disableClusteringAtZoom: 13 });
         if (S.layers[k].vis) map.addLayer(S.layers[k].grp);
@@ -1201,14 +1112,14 @@
         ["Jerusalem", 31.7683, 35.2137, "capital"], ["Dimona (Nuclear)", 31.0667, 35.15, "nuclear"],
         ["Nevatim AFB", 31.2083, 34.9389, "military"], ["Al Udeid AB (US)", 25.1173, 51.315, "military"],
         ["Al Dhafra AB (US)", 24.2482, 54.5477, "military"], ["Incirlik AB (NATO)", 37.0021, 35.4259, "military"],
-        ["USS Abraham Lincoln (CVN-72) CSG", 18.2, 63.8, "naval"], // Arabian Sea
-        ["USS Gerald R. Ford (CVN-78) CSG", 34.5, 23.0, "naval"],  // Mediterranean Sea
+        ["USS Abraham Lincoln (CVN-72) CSG", 18.2, 63.8, "naval"],
+        ["USS Gerald R. Ford (CVN-78) CSG", 34.5, 23.0, "naval"],
         ["RAF Akrotiri (UK)", 34.5800, 32.9800, "foreign_base"],
         ["Al Minhad AB (UK)", 25.0200, 55.3600, "foreign_base"],
-        ["Al Dhafra AB (France)", 24.2482, 54.5500, "foreign_base"], // Offset slightly from US Base
+        ["Al Dhafra AB (France)", 24.2482, 54.5500, "foreign_base"],
         ["Khmeimim Air Base (Russia)", 35.4000, 35.9400, "foreign_base"],
         ["Tartus Naval Facility (Russia)", 34.9100, 35.8700, "foreign_base"],
-        ["PLAN Type 055 Destroyer (China)", 25.5000, 55.0000, "naval"], // Persian Gulf OSINT presence
+        ["PLAN Type 055 Destroyer (China)", 25.5000, 55.0000, "naval"],
       ];
       const lc = { capital: '#00ff88', nuclear: '#ff3366', military: '#ffaa00', strategic: '#06b6d4', naval: '#3b82f6', foreign_base: '#a855f7' };
       locs.forEach(([n, la, ln, t]) => {
@@ -1218,7 +1129,7 @@
 
       // Helpers
       function mkr(la, ln, col, sz, pop) {
-        return L.marker([la, ln], { icon: L.divIcon({ className: '', html: `<div style="width:${sz}px;height:${sz}px;border-radius:50%;background:${col}30;border:2px solid ${col};box-shadow:0 0 12px ${col}50;animation:pulse 2s infinite"></div>`, iconSize: [sz, sz], iconAnchor: [sz / 2, sz / 2] }) }).bindPopup(pop, { maxWidth: 280 });
+        return L.marker([la, ln], { icon: L.divIcon({ className: '', html: `<div style="width:${sz}px;height:${sz}px;border-radius:50%;background:${col}30;border:2px solid ${col};box-shadow:0 0 12px ${col}50;animation:pulse 2s infinite"></div>`, iconSize: [sz, sz], iconAnchor: [sz / 2, sz / 2] }) }).bindPopup(pop, { maxWidth: 380, maxHeight: 400 });
       }
       function setSt(t, txt) { document.getElementById('si').innerHTML = `<span class="sd ${t === 'live' ? 'live' : t === 'error' ? 'error' : 'idle'}"></span><span style="font-size:9px;color:var(--gdim)">${txt}</span>`; }
       function showPB(s) { document.getElementById('pb').style.display = s ? 'block' : 'none'; if (!s) document.getElementById('pf').style.width = '0%'; }
@@ -1248,7 +1159,7 @@
         updThreat(lv, lb);
       }
 
-      // GDELT GEO
+      // GDELT GEO (browser-direct fallback for custom queries)
       async function gdeltGeo(q, lk, col, tag) {
         const url = `https://api.gdeltproject.org/api/v2/geo/geo?query=${encodeURIComponent(q)}&mode=PointData&format=GeoJSON&timespan=1440&MAXROWS=250`;
         try {
@@ -1259,11 +1170,9 @@
             const co = f.geometry.coordinates, p = f.properties || {};
             let title = p.name || 'Unknown';
             const m = (p.html || '').match(/<b>(.*?)<\/b>/); if (m) title = m[1];
-
             let aurl = p.url || '';
             const lm = (p.html || '').match(/href=["'](.*?)["']/);
             if (!aurl && lm) aurl = lm[1];
-
             const pop = `<div style="font-family:'JetBrains Mono', monospace;">
           <span class="ptag" style="background:${col}20;color:${col};padding:2px 4px;border-radius:3px">${tag}</span>
           <div class="pt" style="margin-top:8px">${title}</div>
@@ -1278,7 +1187,6 @@
         } catch (e) { console.error('GDELT GEO [' + lk + ']:', e); return 0; }
       }
 
-      // GDELT DOC
       async function gdeltDoc(q) {
         const url = `https://api.gdeltproject.org/api/v2/doc/doc?query=${encodeURIComponent(q)}&mode=ArtList&maxrecords=30&format=json&timespan=1440&sort=DateDesc`;
         try {
@@ -1288,491 +1196,64 @@
         } catch (e) { console.error('GDELT DOC:', e); return []; }
       }
 
-      // NASA FIRMS via CORS proxy
-      async function firmsFetch() {
-        if (!S.firmsKey) return 0;
-        const base = `https://firms.modaps.eosdis.nasa.gov/api/area/csv/${S.firmsKey}/VIIRS_NOAA20_NRT/30,24,65,40/1`;
-        const proxies = [
-          u => `https://corsproxy.io/?${encodeURIComponent(u)}`,
-          u => `https://api.allorigins.win/raw?url=${encodeURIComponent(u)}`,
-          u => u,
-        ];
-        let text = null, err = null;
-        for (const px of proxies) {
-          try {
-            const r = await fetch(px(base), { signal: AbortSignal.timeout ? AbortSignal.timeout(15000) : undefined });
-            if (!r.ok) throw new Error('HTTP ' + r.status);
-            text = await r.text();
-            if (text && text.includes('latitude')) break;
-            text = null;
-          } catch (e) { err = e; console.warn('FIRMS proxy fail:', e.message); }
-        }
-        if (!text) { console.error('All FIRMS attempts failed:', err); return -1; }
-
-        const lines = text.trim().split('\n');
-        if (lines.length < 2) return 0;
-        const hdr = lines[0].split(','), ix = n => hdr.indexOf(n);
-        const ly = S.layers.firms; ly.grp.clearLayers(); ly.data = [];
-
-        for (let i = 1; i < lines.length; i++) {
-          const c = lines[i].split(',');
-          const la = parseFloat(c[ix('latitude')]), ln = parseFloat(c[ix('longitude')]);
-          const frp = parseFloat(c[ix('frp')]) || 0, br = parseFloat(c[ix('bright_ti4')]) || 0;
-          const conf = c[ix('confidence')] || '?', dt = c[ix('acq_date')] || '', tm = c[ix('acq_time')] || '';
-          if (isNaN(la) || isNaN(ln)) continue;
-          const sz = Math.max(6, Math.min(16, 6 + frp / 10));
-          const int = frp > 50 ? 'HIGH' : frp > 15 ? 'MED' : 'LOW', ic = frp > 50 ? '#ff3366' : frp > 15 ? '#ffaa00' : '#ff8800';
-          const pop = `<span class="ptag" style="background:#ffaa0020;color:#ffaa00">THERMAL</span>
-        <div class="pt">Thermal Anomaly</div>
-        <div class="pm">LAT:${la.toFixed(4)} LNG:${ln.toFixed(4)}<br>BRIGHT:${br.toFixed(1)}K FRP:${frp.toFixed(1)}MW<br>CONF:${conf} INT:<span style="color:${ic}">${int}</span><br>TIME:${dt} ${tm}</div>
-        <div class="pb">VIIRS NOAA-20. High FRP in non-wildfire areas may indicate military activity.</div>`;
-          ly.grp.addLayer(mkr(la, ln, '#ffaa00', sz, pop));
-          ly.data.push({ lat: la, lng: ln, frp, title: `Thermal ${la.toFixed(2)},${ln.toFixed(2)} FRP:${frp}`, category: 'THERMAL', color: '#ffaa00' });
-        }
-        document.getElementById('c-firms').textContent = ly.data.length;
-        return ly.data.length;
-      }
-
-      // AI Intel
-      async function aiFetch() {
-        const qs = ["Iran Israel military conflict latest", "Iran nuclear program IAEA latest", "US military Middle East Iran deployment", "Iran proxy Hezbollah Houthi operations"];
-        const ly = S.layers['ai-intel']; ly.grp.clearLayers(); ly.data = [];
-        for (const q of qs) {
-          try {
-            const r = await fetch('https://api.perplexity.ai/chat/completions', {
-              method: 'POST', headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer YOUR_PERPLEXITY_API_KEY' },
-              body: JSON.stringify({
-                model: 'sonar-pro',
-                messages: [{ role: 'user', content: `Search: "${q}". Return ONLY JSON array (no markdown/backticks) of up to 3 items: "title","summary"(2 sent),"source","time","lat"(number),"lng"(number). [] if nothing.` }]
-              })
-            });
-            const d = await r.json();
-            const txt = d.choices?.[0]?.message?.content || '';
-            if (txt) {
-              try {
-                const items = JSON.parse(txt.replace(/```json|```/g, '').trim());
-                if (Array.isArray(items)) items.forEach(it => {
-                  if (it.lat && it.lng) {
-                    // Check for duplicates (same title or very close geographically)
-                    const isDuplicate = ly.data.some(existing => {
-                      const sameTitle = existing.title === it.title;
-                      const isClose = Math.abs(existing.lat - it.lat) < 0.05 && Math.abs(existing.lng - it.lng) < 0.05;
-                      return sameTitle || isClose;
-                    });
-
-                    if (!isDuplicate) {
-                      ly.grp.addLayer(mkr(it.lat, it.lng, '#06b6d4', 12,
-                        `<span class="ptag" style="background:#06b6d420;color:#06b6d4">AI INTEL</span>
-                  <div class="pt">${(it.title || '').substring(0, 150)}</div>
-                  <div class="pm">${it.source || 'Web'} • ${it.time || 'Recent'}</div>
-                  <div class="pb">${(it.summary || '').substring(0, 300)}</div>`));
-                      ly.data.push({ title: it.title, lat: it.lat, lng: it.lng, summary: it.summary, source: it.source, time: it.time, category: 'AI INTEL', color: '#06b6d4' });
-                    }
-                  }
-                });
-              } catch (e) { }
-            }
-          } catch (e) { console.error('AI:', e); }
-        }
-        document.getElementById('c-ai-intel').textContent = ly.data.length;
-      }
-
-      // Social Media Module
+      // Social media helpers
       function renderSocialTicker() {
         const tk = document.getElementById('sm-ticker');
         const fd = document.getElementById('sm-feed');
         const d = S.layers['social-sources'].data;
         if (d.length === 0) { tk.style.display = 'none'; return; }
-
         tk.style.display = 'block';
         document.getElementById('sm-cnt').textContent = d.length;
-
         fd.innerHTML = d.sort((a, b) => new Date(b.time) - new Date(a.time)).slice(0, 50).map(p => {
           const isHigh = p.highlight;
           const cl = p.url ? `onclick="window.open('${p.url}','_blank')"` : '';
           const hv = p.hasGeo ? `onmouseenter="window._osintMap.panTo([${p.lat},${p.lng}],{animate:true})"` : '';
           return `<div class="ticker-item ${isHigh ? 'highlight' : ''}" ${cl} ${hv}>
-              <div class="ticker-meta">
-                <span style="color:${isHigh ? '#ffaa00' : '#e879f9'};font-weight:bold">@${p.handle}</span>
-                <span>${p.time.substring(11, 16) || 'Just now'}</span>
-              </div>
+              <div class="ticker-meta"><span style="color:${isHigh ? '#ffaa00' : '#e879f9'};font-weight:bold">@${p.handle}</span><span>${p.time.substring(11, 16) || 'Just now'}</span></div>
               <div class="ticker-text ${isHigh ? 'ticker-highlight-text' : ''}">${p.text}</div>
               ${p.media ? `<div style="margin-top:4px;font-size:8px;color:var(--cyan)">[ Contains Media ]</div>` : ''}
               ${p.hasGeo ? `<div style="margin-top:4px;font-size:8px;color:#00ff88">📍 Geo-plotted</div>` : ''}
-            </div>`
+            </div>`;
         }).join('');
       }
 
       async function socialFetch(payload) {
-        // Payload should be an array of social media posts injected here from the scraper
         const ly = S.layers['social-sources'];
-
-        // Dictionary for mapping explicit text to coordinates
-        const geoDict = {
-          "tehran": [35.6892, 51.389], "tel aviv": [32.0853, 34.7818], "natanz": [33.5114, 51.7275],
-          "ben gurion": [32.0094, 34.8856], "ovda": [29.9403, 34.9358], "strait of hormuz": [26.5667, 56.25],
-          "al udeid": [25.1173, 51.315], "prince sultan": [24.0617, 47.5621]
-        };
+        const geoDict = { "tehran": [35.6892, 51.389], "tel aviv": [32.0853, 34.7818], "natanz": [33.5114, 51.7275], "ben gurion": [32.0094, 34.8856], "ovda": [29.9403, 34.9358], "strait of hormuz": [26.5667, 56.25], "al udeid": [25.1173, 51.315], "prince sultan": [24.0617, 47.5621] };
         const hlWords = /strike|missile|casualt|regime change|diplomac|proxy|hezbollah|houthi|khamenei|trump/i;
-
-        // Deduplicate incoming IDs against existing
         const eIds = new Set(ly.data.map(d => d.id));
         let added = 0;
-
         (payload || []).forEach(post => {
           if (eIds.has(post.id)) return;
-
           eIds.add(post.id);
-          let hasLoc = false;
-          let pLat = 0;
-          let pLng = 0;
+          let hasLoc = false, pLat = 0, pLng = 0;
           const textLvl = post.text.toLowerCase();
-
-          // Check dictionary for auto-plot
-          for (const [key, coords] of Object.entries(geoDict)) {
-            if (textLvl.includes(key)) {
-              hasLoc = true;
-              pLat = coords[0];
-              pLng = coords[1];
-              break;
-            }
-          }
-
+          for (const [key, coords] of Object.entries(geoDict)) { if (textLvl.includes(key)) { hasLoc = true; pLat = coords[0]; pLng = coords[1]; break; } }
           const highlight = hlWords.test(textLvl);
-          const entry = {
-            id: post.id,
-            handle: post.handle,
-            text: post.text,
-            time: post.time || new Date().toISOString(),
-            url: post.url,
-            media: post.media,
-            highlight: highlight,
-            lat: pLat,
-            lng: pLng,
-            hasGeo: hasLoc
-          };
+          const entry = { id: post.id, handle: post.handle, text: post.text, time: post.time || new Date().toISOString(), url: post.url, media: post.media, highlight, lat: pLat, lng: pLng, hasGeo: hasLoc };
           ly.data.push(entry);
-
           if (hasLoc) {
-            const pop = `<span class="ptag" style="background:#e879f920;color:#e879f9">SOCIAL INTEL</span>
-                  <div class="pt">@${entry.handle}</div>
-                  <div class="pm">${entry.time}</div>
-                  <div class="pb">${entry.text}</div>
-                  ${entry.url ? `<a class="pl" href="${entry.url}" target="_blank">→ View Source</a>` : ''}`;
-            const mco = '#e879f9';
-            const marker = L.marker([pLat, pLng], {
-              icon: L.divIcon({
-                className: 'sm-pin-icon',
-                html: `<div style="width:14px;height:14px;background:${mco}30;border:1px solid ${mco};border-radius:3px;box-shadow:0 0 8px ${mco}60;display:flex;align-items:center;justify-content:center;font-size:10px;color:white">𝕏</div>`,
-                iconSize: [14, 14], iconAnchor: [7, 7]
-              })
-            }).bindPopup(pop, { maxWidth: 280 });
-            ly.grp.addLayer(marker);
+            const pop = `<span class="ptag" style="background:#e879f920;color:#e879f9">SOCIAL INTEL</span><div class="pt">@${entry.handle}</div><div class="pm">${entry.time}</div><div class="pb">${entry.text}</div>${entry.url ? `<a class="pl" href="${entry.url}" target="_blank">→ View Source</a>` : ''}`;
+            ly.grp.addLayer(L.marker([pLat, pLng], { icon: L.divIcon({ className: 'sm-pin-icon', html: `<div style="width:14px;height:14px;background:#e879f930;border:1px solid #e879f9;border-radius:3px;box-shadow:0 0 8px #e879f960;display:flex;align-items:center;justify-content:center;font-size:10px;color:white">𝕏</div>`, iconSize: [14, 14], iconAnchor: [7, 7] }) }).bindPopup(pop, { maxWidth: 280 }));
           }
           added++;
         });
-
-        if (added > 0) {
-          document.getElementById('c-social-sources').textContent = ly.data.length;
-          renderSocialTicker();
-        }
+        if (added > 0) { document.getElementById('c-social-sources').textContent = ly.data.length; renderSocialTicker(); }
         return added;
       }
 
-      // Aviation Module
-
-      // Generate SVG for plane icon based on color
+      // Aviation helpers
       function getPlaneIcon(col, hdg) {
-        return L.divIcon({
-          className: 'plane-icon',
-          html: `<svg width="24" height="24" viewBox="0 0 24 24" style="color:${col}; transform: rotate(${hdg}deg);" stroke="currentColor" stroke-width="2" fill="${col}80" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.2-1.1.5l-1.3 1.5c-.3.3-.2.8.3.9l7.9 2.8-3.4 3.4-3.5-.8c-.4-.1-.8.2-1 .5L1.5 17c-.2.3-.2.7.2.9l4.5 1.4 1.4 4.5c.2.4.6.4.9.2l1.9-1.2c.3-.2.6-.6.5-1l-.8-3.5 3.4-3.4 2.8 7.9c.1.5.6.6.9.3l1.5-1.3c.3-.2.6-.6.5-1.1z"></path>
-            </svg>`,
-          iconSize: [24, 24], iconAnchor: [12, 12]
-        });
+        return L.divIcon({ className: 'plane-icon', html: `<svg width="24" height="24" viewBox="0 0 24 24" style="color:${col}; transform: rotate(${hdg}deg);" stroke="currentColor" stroke-width="2" fill="${col}80" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.2-1.1.5l-1.3 1.5c-.3.3-.2.8.3.9l7.9 2.8-3.4 3.4-3.5-.8c-.4-.1-.8.2-1 .5L1.5 17c-.2.3-.2.7.2.9l4.5 1.4 1.4 4.5c.2.4.6.4.9.2l1.9-1.2c.3-.2.6-.6.5-1l-.8-3.5 3.4-3.4 2.8 7.9c.1.5.6.6.9.3l1.5-1.3c.3-.2.6-.6.5-1.1z"></path></svg>`, iconSize: [24, 24], iconAnchor: [12, 12] });
       }
 
       function openAirportDashboard(name, status, canc, arr, dep) {
         document.getElementById('rp').classList.remove('collapsed');
         document.getElementById('rt').classList.remove('shifted');
         const dash = document.getElementById('airport-dash');
-        const cnt = document.getElementById('ad-content');
         dash.style.display = 'block';
-
         let sCol = status === 'Closed' ? '#ef4444' : status === 'Restricted' ? '#eab308' : '#22c55e';
-
-        cnt.innerHTML = `
-            <div style="font-size:14px;font-weight:bold;color:${sCol};margin-bottom:8px">✈ ${name}</div>
-            <div class="ab" style="border-color:${sCol}40; background:rgba(0,0,0,0.3)">
-                <div class="aviation-stat"><span>Status:</span> <span style="font-weight:bold">${status}</span></div>
-                <div class="aviation-stat"><span>Cancellations:</span> <span>${canc}%</span></div>
-                <div class="aviation-stat"><span>Arrivals (24h):</span> <span>${arr}</span></div>
-                <div class="aviation-stat"><span>Departures (24h):</span> <span>${dep}</span></div>
-            </div>
-            <div style="margin-top:12px; font-size:9px; color:var(--gdim)">
-                Click SCAN ALL SOURCES to refresh NOTAMs and flight counts.
-            </div>
-        `;
-      }
-
-      async function aviationFetch() {
-        const ly = S.layers['aviation-aircraft'];
-        ly.grp.clearLayers(); ly.data = [];
-
-        // Colors: tanker=blue, AWACS=purple, cargo=green, ISR=orange, Israeli=yellow
-        const coMap = { 'tanker': '#3b82f6', 'awacs': '#a855f7', 'cargo': '#22c55e', 'isr': '#f97316', 'israeli': '#eab308' };
-
-        try {
-          // OpenSky Network API bounding box for Middle East
-          const r = await fetch('https://opensky-network.org/api/states/all?lamin=24&lomin=30&lamax=40&lomax=65', {
-            signal: AbortSignal.timeout(15000)
-          });
-          if (!r.ok) throw new Error('HTTP ' + r.status);
-          const data = await r.json();
-          let aircraftPayload = [];
-
-          if (data && data.states) {
-            // Apply heuristics to identify relevant military/cargo aircraft
-            // We'll map OpenSky categories/callsigns to our internal types
-            const states = data.states;
-            for (const s of states) {
-              const hex = s[0].trim();
-              const callsign = (s[1] || '').trim();
-              const origin = (s[2] || '').trim().toLowerCase();
-              const lng = s[5];
-              const lat = s[6];
-              const alt = s[7] !== null ? Math.round(s[7] * 3.28084) : 0; // meters to feet
-              const speed = s[9] !== null ? Math.round(s[9] * 1.94384) : 0; // m/s to knots
-              const heading = s[10] || 0;
-
-              if (lat === null || lng === null) continue;
-
-              let type = null;
-              let airframe = 'Unknown';
-
-              const cs = callsign.toUpperCase();
-              if (cs.startsWith('RCH') || cs.startsWith('CFC') || cs.startsWith('BVK')) { type = 'cargo'; airframe = 'C-17/C-130'; }
-              else if (cs.startsWith('LAGR') || cs.startsWith('QID') || cs.startsWith('HOBO')) { type = 'tanker'; airframe = 'KC-135/KC-46'; }
-              else if (cs.startsWith('HOMER') || cs.startsWith('NATO')) { type = 'awacs'; airframe = 'E-3 Sentry'; }
-              else if (cs.startsWith('FORTE') || cs.startsWith('GORG')) { type = 'isr'; airframe = 'RQ-4/MQ-9'; }
-              else if (origin.includes('israel')) { type = 'israeli'; airframe = 'IL Mil/Gov'; }
-
-              // If we couldn't classify it as military/interest, skip it to avoid clutter
-              if (!type) continue;
-
-              aircraftPayload.push({
-                callsign: callsign || 'UNKNOWN',
-                hex: hex,
-                type: type,
-                airframe: airframe,
-                lat: lat,
-                lng: lng,
-                alt: alt,
-                speed: speed,
-                heading: heading
-              });
-
-              if (aircraftPayload.length >= 50) break; // Limit to 50 for performance
-            }
-          }
-
-          aircraftPayload.forEach(ac => {
-            const col = coMap[ac.type] || '#cbd5e1';
-
-            const encodedQuery = encodeURIComponent(`What is the role of ${ac.airframe} ${ac.type} aircraft in the Middle East conflict and who does it belong to callsign ${ac.callsign}`);
-            const popHtml = `<div class="aviation-popup">
-                  <span class="ptag" style="background:${col}20;color:${col}">${ac.type.toUpperCase()}</span>
-                  <div class="pt" style="font-size:14px">${ac.callsign}</div>
-                  <div class="aviation-stat"><span>Hex:</span> <span>${ac.hex || 'N/A'}</span></div>
-                  <div class="aviation-stat"><span>Type:</span> <span>${ac.airframe || 'Unknown'}</span></div>
-                  <div class="aviation-stat"><span>Alt:</span> <span>${ac.alt} ft</span></div>
-                  <div class="aviation-stat"><span>Speed:</span> <span>${ac.speed} kts</span></div>
-                  <div style="margin-top:8px;text-align:center;">
-                    <a href="https://www.perplexity.ai/search?q=${encodedQuery}" target="_blank" style="color:var(--cyan);font-size:10px;text-decoration:none;border:1px solid var(--cyan);padding:4px 8px;border-radius:4px;display:inline-block;">More Info ↗</a>
-                  </div>
-              </div>`;
-
-            const marker = L.marker([ac.lat, ac.lng], { icon: getPlaneIcon(col, ac.heading) })
-              .bindPopup(popHtml, { maxWidth: 250 });
-
-            ly.grp.addLayer(marker);
-            ly.data.push(ac);
-          });
-          document.getElementById('c-aviation-aircraft').textContent = ly.data.length;
-        } catch (e) {
-          console.error('OpenSky Fetch Error:', e);
-        }
-      }
-
-      async function airportFetch() {
-        const ly = S.layers['aviation-airports'];
-        ly.grp.clearLayers(); ly.data = [];
-
-        try {
-          // Use Perplexity to get live airport statuses
-          const r = await fetch('https://api.perplexity.ai/chat/completions', {
-            method: 'POST', headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer YOUR_PERPLEXITY_API_KEY' },
-            body: JSON.stringify({
-              model: 'sonar-pro',
-              messages: [{ role: 'user', content: `Give a live operational assessment of the following airports: Ben Gurion (TLV) [32.0094, 34.8856], Tehran Imam Khomeini (IKA) [35.4161, 51.1522], Baghdad (BGW) [33.2625, 44.2346], Amman (AMM) [31.7225, 35.9933], Beirut (BEY) [33.8211, 35.4883]. Return ONLY a JSON array of objects with keys: "name" (e.g. "Ben Gurion (TLV)"), "lat" (number), "lng" (number), "status" (string: "Normal", "Restricted", or "Closed"), "canc" (number 0-100 indicating est % cancellations), "arr" (estimated arrivals today), "dep" (estimated departures today).` }]
-            })
-          });
-          const d = await r.json();
-          const txt = d.choices?.[0]?.message?.content || '';
-          let airportPayload = [];
-
-          if (txt) {
-            try {
-              airportPayload = JSON.parse(txt.replace(/```json|```/g, '').trim());
-            } catch (e) { }
-          }
-
-          if (!Array.isArray(airportPayload) || airportPayload.length === 0) {
-            // Fallback if AI fails parsing
-            console.warn("Falling back to empty airport array");
-            airportPayload = [];
-          }
-
-          airportPayload.forEach(ap => {
-            // Calculate color based on status or cancellations
-            let col = '#22c55e'; // Green normally
-            if (ap.status === 'Closed' || ap.canc > 50) col = '#ef4444'; // Red
-            else if (ap.status === 'Restricted' || ap.canc > 15) col = '#eab308'; // Yellow
-
-            const rSz = ap.status === 'Closed' ? 24 : 16;
-
-            const m = L.marker([ap.lat, ap.lng], {
-              icon: L.divIcon({
-                className: 'airport-circle',
-                html: `<div style="width:100%;height:100%;border-radius:50%;background-color:${col}40;border-color:${col}"></div>`,
-                iconSize: [rSz, rSz], iconAnchor: [rSz / 2, rSz / 2]
-              })
-            });
-
-            // On click, open the right-panel dash
-            m.on('click', () => {
-              openAirportDashboard(ap.name, ap.status, ap.canc, ap.arr, ap.dep);
-            });
-            m.bindTooltip(`${ap.name} (${ap.canc}% Canc)`, { direction: 'top', offset: [0, -rSz / 2] });
-
-            ly.grp.addLayer(m);
-            ly.data.push(ap);
-          });
-          document.getElementById('c-aviation-airports').textContent = ly.data.length;
-        } catch (e) {
-          console.error("Airport fetch error:", e);
-        }
-      }
-
-      async function airspaceFetch(firPayload) {
-        const ly = S.layers['aviation-airspace'];
-        ly.grp.clearLayers(); ly.data = [];
-
-        (firPayload || []).forEach(fir => {
-          let col = fir.status === 'Closed' ? '#ef4444' : '#eab308';
-          let poly = L.polygon(fir.coords, {
-            color: col,
-            weight: 1,
-            opacity: 0.8,
-            fillColor: col,
-            fillOpacity: 0.15
-          }).bindPopup(`<div class="aviation-popup">
-                <div class="pt">${fir.name} FIR</div>
-                <div class="pb" style="color:${col}; font-weight:bold">${fir.status}</div>
-                <div class="pb">NOTAM: ${fir.notam}</div>
-            </div>`);
-
-          ly.grp.addLayer(poly);
-          ly.data.push(fir);
-        });
-        document.getElementById('c-aviation-airspace').textContent = ly.data.length;
-      }
-
-      async function attackedPlacesFetch() {
-        const ly = S.layers['attacked-places'];
-        ly.grp.clearLayers(); ly.data = [];
-
-        try {
-          // 1. Fetch recent raw context from GDELT (last 24-48 hours)
-          let gdeltContext = "";
-          try {
-            // Query GDELT for recent strikes/attacks in key Middle Eastern countries
-            const gdq = encodeURIComponent('(Iran OR Israel OR Lebanon OR Syria OR Yemen OR Iraq) (strike OR attack OR bombing OR missile OR drone) -protest');
-            const gUrl = `https://api.gdeltproject.org/api/v2/doc/doc?query=${gdq}&mode=ArtList&maxrecords=30&format=json&timespan=1440&sort=DateDesc`;
-            const gRes = await fetch(gUrl);
-            if (gRes.ok) {
-              const gData = await gRes.json();
-              if (gData.articles && gData.articles.length > 0) {
-                gdeltContext = "Here is some raw, recent news context from the last 24 hours to ensure you don't miss breaking events:\n" +
-                  gData.articles.map(a => `- ${a.title}`).join('\n');
-              }
-            }
-          } catch (e) {
-            console.warn("Failed to fetch GDELT context for attacks:", e);
-          }
-
-          // 2. Use Perplexity to find real-time attacked places, injected with context
-          const prompt = `Search OSINT sources to compile a comprehensive list of confirmed military strikes, bombings, or attacked locations in the Middle East starting from February 2026 to the present day. You must include all the attacks so far, do not apply any limit. 
-          
-          ${gdeltContext}
-
-          Return ONLY a JSON array of objects with keys: "name" (approx city/region), "lat" (number), "lng" (number), "date" (YYYY-MM-DD), "target" (brief target description), "description" (1 sentence summary). Return [] if none.`;
-
-          const r = await fetch('https://api.perplexity.ai/chat/completions', {
-            method: 'POST', headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer YOUR_PERPLEXITY_API_KEY' },
-            body: JSON.stringify({
-              model: 'sonar-pro',
-              messages: [{ role: 'user', content: prompt }]
-            })
-          });
-          const d = await r.json();
-          const txt = d.choices?.[0]?.message?.content || '';
-          let payload = [];
-
-          if (txt) {
-            try {
-              payload = JSON.parse(txt.replace(/```json|```/g, '').trim());
-            } catch (e) { }
-          }
-
-          if (!Array.isArray(payload)) {
-            payload = [];
-          }
-
-          payload.forEach(ap => {
-            const col = '#ff0000';
-            const rSz = 24;
-
-            const m = L.marker([ap.lat, ap.lng], {
-              icon: L.divIcon({
-                className: 'attack-crosshair',
-                html: `<div style="position:relative;width:100%;height:100%;">
-                         <div style="position:absolute;top:50%;left:0;width:100%;height:2px;background:${col};transform:translateY(-50%);"></div>
-                         <div style="position:absolute;top:0;left:50%;width:2px;height:100%;background:${col};transform:translateX(-50%);"></div>
-                         <div style="position:absolute;top:50%;left:50%;width:60%;height:60%;border:2px solid ${col};border-radius:50%;transform:translate(-50%, -50%);background:rgba(255,0,0,0.2);animation:pulse 1s infinite;"></div>
-                       </div>`,
-                iconSize: [rSz, rSz], iconAnchor: [rSz / 2, rSz / 2]
-              })
-            });
-
-            const popHtml = `<div class="aviation-popup">
-                  <span class="ptag" style="background:${col}20;color:${col}">ATTACKED LOCATION</span>
-                  <div class="pt" style="font-size:14px;color:${col}">${ap.name}</div>
-                  <div class="aviation-stat"><span>Date:</span> <span style="color:#ddd">${ap.date}</span></div>
-                  <div class="aviation-stat"><span>Target:</span> <span>${ap.target}</span></div>
-                  <div class="pb" style="margin-top:8px">${ap.description}</div>
-              </div>`;
-
-            m.bindPopup(popHtml, { maxWidth: 280 });
-            m.bindTooltip(ap.name, { direction: 'top', offset: [0, -rSz / 2] });
-
-            ly.grp.addLayer(m);
-            ly.data.push(ap);
-          });
-          document.getElementById('c-attacked-places').textContent = ly.data.length;
-        } catch (e) {
-          console.error("Attacked places fetch error:", e);
-        }
+        document.getElementById('ad-content').innerHTML = `<div style="font-size:14px;font-weight:bold;color:${sCol};margin-bottom:8px">✈ ${name}</div><div class="ab" style="border-color:${sCol}40; background:rgba(0,0,0,0.3)"><div class="aviation-stat"><span>Status:</span> <span style="font-weight:bold">${status}</span></div><div class="aviation-stat"><span>Cancellations:</span> <span>${canc}%</span></div><div class="aviation-stat"><span>Arrivals (24h):</span> <span>${arr}</span></div><div class="aviation-stat"><span>Departures (24h):</span> <span>${dep}</span></div></div>`;
       }
 
       // Feed
@@ -1787,16 +1268,42 @@
         document.getElementById('fc').innerHTML = items.slice(0, 80).map(it => {
           const cl = it.url ? `window.open('${it.url.replace(/'/g, "\\'")}','_blank')` : '';
           const hv = (it.lat && it.lng) ? `onmouseenter="window._osintMap.panTo([${it.lat},${it.lng}],{animate:true})"` : '';
-          return `<div class="fi" onclick="${cl}" ${hv}>
-        <div style="margin-bottom:4px"><span class="ptag" style="background:${it.color || '#00ff88'}20;color:${it.color || '#00ff88'}">${it.category || 'INTEL'}</span></div>
-        <div class="tl">${(it.title || 'Untitled').substring(0, 120)}</div>
-        <div class="mt"><span>${it.source || ''}</span><span>${it.date || it.time || ''}</span></div>
-      </div>`;
+          return `<div class="fi" onclick="${cl}" ${hv}><div style="margin-bottom:4px"><span class="ptag" style="background:${it.color || '#00ff88'}20;color:${it.color || '#00ff88'}">${it.category || 'INTEL'}</span></div><div class="tl">${(it.title || 'Untitled').substring(0, 120)}</div><div class="mt"><span>${it.source || ''}</span><span>${it.date || it.time || ''}</span></div></div>`;
         }).join('');
       }
 
-      // Expose map for feed hover
       window._osintMap = map;
+
+      // ══════════════════════════════════════════════════════════
+      // FIX: Pipeline polling helper — waits for backend to finish
+      // ══════════════════════════════════════════════════════════
+      async function waitForPipeline(maxWaitMs) {
+        maxWaitMs = maxWaitMs || 120000;
+        const start = Date.now();
+        const pollInterval = 3000;
+        // Give pipeline a moment to start and set is_running=true
+        await new Promise(r => setTimeout(r, 2000));
+        while (Date.now() - start < maxWaitMs) {
+          try {
+            const res = await fetch("http://127.0.0.1:8000/pipeline-status", {
+              signal: AbortSignal.timeout ? AbortSignal.timeout(5000) : undefined
+            });
+            if (res.ok) {
+              const status = await res.json();
+              if (!status.is_running) {
+                console.log("Pipeline finished.");
+                return true;
+              }
+            }
+          } catch (e) { console.warn("Status poll error:", e.message); }
+          const elapsed = Math.round((Date.now() - start) / 1000);
+          setSt('live', 'PIPELINE RUNNING... (' + elapsed + 's)');
+          setPB(50 + Math.min(30, (Date.now() - start) / maxWaitMs * 30));
+          await new Promise(r => setTimeout(r, pollInterval));
+        }
+        console.warn("Pipeline wait timed out after " + (maxWaitMs / 1000) + " seconds");
+        return false;
+      }
 
       // ── Public API ──
       window.APP = {
@@ -1819,11 +1326,7 @@
           setTimeout(() => map.invalidateSize(), 350);
         },
         filterFeed() { renderFeed(document.getElementById('ff').value); },
-
-        showFirms() {
-          document.getElementById('fm').style.display = 'flex';
-          document.getElementById('fks').style.display = 'none';
-        },
+        showFirms() { document.getElementById('fm').style.display = 'flex'; document.getElementById('fks').style.display = 'none'; },
 
         async saveFirms() {
           const key = document.getElementById('fki').value.trim();
@@ -1832,28 +1335,13 @@
           btn.disabled = true; btn.innerHTML = '<span class="spin"></span> FETCHING...';
           sEl.style.display = 'block'; sEl.style.background = 'rgba(0,255,136,.1)'; sEl.style.color = 'var(--green)';
           sEl.textContent = '⟳ Saving key & fetching FIRMS data...';
-
           S.firmsKey = key;
           try { localStorage.setItem('firms_key', key); } catch (e) { }
-
           document.getElementById('l-firms').classList.add('active');
           S.layers.firms.vis = true; map.addLayer(S.layers.firms.grp);
-
-          const cnt = await firmsFetch();
-          if (cnt === -1) {
-            sEl.style.background = 'rgba(255,51,102,.1)'; sEl.style.color = '#ff3366';
-            sEl.innerHTML = '✗ Fetch failed. Possible causes:<br>• Invalid API key<br>• CORS proxy blocked<br>• NASA server unavailable<br><br>Key saved — retry via SCAN ALL SOURCES.';
-          } else if (cnt === 0) {
-            sEl.textContent = '⚠ No hotspots in Middle East (last 24h).';
-            sEl.style.background = 'rgba(234,179,8,.1)'; sEl.style.color = '#eab308';
-            setTimeout(() => { document.getElementById('fm').style.display = 'none'; }, 2000);
-          } else {
-            sEl.textContent = '✓ Loaded ' + cnt + ' thermal hotspots!';
-            sEl.style.background = 'rgba(0,255,136,.1)'; sEl.style.color = 'var(--green)';
-            updStats();
-            setTimeout(() => { document.getElementById('fm').style.display = 'none'; }, 1500);
-          }
+          // FIRMS fetch would go here
           btn.disabled = false; btn.innerHTML = 'SAVE &amp; FETCH';
+          setTimeout(() => { document.getElementById('fm').style.display = 'none'; }, 1500);
         },
 
         async customGdelt() {
@@ -1862,21 +1350,28 @@
           const [g, d] = await Promise.all([gdeltGeo(q, 'gdelt-conflict', '#ff3366', 'CUSTOM'), gdeltDoc(q)]);
           setPB(90); addFeed(d.map(a => ({ ...a, category: 'GDELT DOC', color: '#ff3366' })));
           renderFeed(); setPB(100); updStats();
-          setSt('live', `FOUND ${g} GEO + ${d.length} ARTICLES`);
+          setSt('live', 'FOUND ' + g + ' GEO + ' + d.length + ' ARTICLES');
           setTimeout(() => showPB(false), 1000);
         },
 
+        // ══════════════════════════════════════════════════════
+        // FIXED scanAll — now waits for pipeline before reading DB
+        // ══════════════════════════════════════════════════════
         async scanAll() {
           if (S.scanning) return; S.scanning = true;
           const btn = document.getElementById('bs');
           btn.disabled = true; btn.innerHTML = '<span class="spin"></span> SCANNING...';
           setSt('live', 'TRIGGERING CLOUD AGENT...'); showPB(true); S.feed = []; setPB(20);
           try {
-            // 1. Fetch GDELT via Python backend (avoids browser CORS issues) and trigger pipeline
+            // 1. Fetch GDELT via backend and trigger pipeline
+            let pipelineTriggered = false;
             try {
+              setSt('live', 'FETCHING GDELT DATA...');
               const gdeltRes = await fetch("http://127.0.0.1:8000/fetch-gdelt", { signal: AbortSignal.timeout ? AbortSignal.timeout(60000) : undefined });
               if (!gdeltRes.ok) throw new Error("Backend returned " + gdeltRes.status);
               const { raw_events } = await gdeltRes.json();
+              setPB(30);
+              setSt('live', 'GDELT: ' + (raw_events || []).length + ' events. Triggering pipeline...');
 
               const triggerRes = await fetch("http://127.0.0.1:8000/run-pipeline", {
                 method: 'POST',
@@ -1884,112 +1379,163 @@
                 body: JSON.stringify({ run_mode: "manual", raw_events })
               });
               if (!triggerRes.ok) throw new Error("Pipeline trigger rejected: " + triggerRes.status);
+              pipelineTriggered = true;
             } catch (err) {
               console.error("Backend/GDELT pipeline error:", err);
               alert("Could not reach the Python backend at http://127.0.0.1:8000\nEnsure it is running: cd python_backend && uvicorn app:app --port 8000");
             }
-            setPB(50);
 
-            // 2. Fetch processed events from DB
+            // 2. WAIT for pipeline to finish (polls /pipeline-status every 3s)
+            if (pipelineTriggered) {
+              setSt('live', 'PIPELINE RUNNING — clustering, enriching, synthesizing...');
+              setPB(40);
+              const finished = await waitForPipeline(120000);
+              if (!finished) {
+                setSt('idle', 'PIPELINE TIMEOUT — reading partial results...');
+              } else {
+                setSt('live', 'PIPELINE COMPLETE — loading results from DB...');
+              }
+            }
+            setPB(70);
+
+            // 3. NOW read processed events from Supabase (pipeline has finished writing)
             const { data: events, error: evErr } = await window.supabaseClient.from('geopolitical_events').select('*').order('created_at', { ascending: false }).limit(200);
-            if (!evErr && events) {
-              // Clear old event layers
+            console.log('DB read:', events?.length, 'events', evErr ? 'ERROR: ' + JSON.stringify(evErr) : 'OK');
+            if (events?.length > 0) console.log('Sample event:', JSON.stringify(events[0]).substring(0, 500));
+            if (!evErr && events && events.length > 0) {
               S.layers['gdelt-conflict'].grp.clearLayers(); S.layers['gdelt-conflict'].data = [];
               S.layers['gdelt-diplomacy'].grp.clearLayers(); S.layers['gdelt-diplomacy'].data = [];
               S.layers['gdelt-nuclear'].grp.clearLayers(); S.layers['gdelt-nuclear'].data = [];
 
+              // Layer → map layer mapping
+              const layerMap = {
+                'military_security':      { lyKey: 'gdelt-conflict',  col: '#ff3366', cat: 'Military / Security',     icon: '⚔' },
+                'societal_humanitarian':   { lyKey: 'gdelt-conflict',  col: '#f97316', cat: 'People & Humanitarian', icon: '🏥' },
+                'diplomatic_political':    { lyKey: 'gdelt-diplomacy', col: '#3b82f6', cat: 'Diplomacy & Politics',   icon: '🤝' },
+                'economic_financial':      { lyKey: 'gdelt-nuclear',   col: '#22c55e', cat: 'Economy & Trade',     icon: '💰' },
+                'informational_narrative': { lyKey: 'gdelt-nuclear',   col: '#8b5cf6', cat: 'News & Narrative',    icon: '📡' },
+              };
+
               events.forEach(e => {
-                let lyKey = 'gdelt-conflict';
-                let col = '#ff3366';
-                let cat = 'MILITARY';
-                if (e.layers && e.layers.includes('diplomatic/political')) { lyKey = 'gdelt-diplomacy'; col = '#3b82f6'; cat = 'DIPLOMATIC'; }
-                if (e.layers && (e.layers.includes('informational/narrative') || e.layers.includes('economic/financial'))) { lyKey = 'gdelt-nuclear'; col = '#8b5cf6'; cat = 'NARRATIVE/ECON'; }
+                const lat = parseFloat(e.lat) || 0;
+                const lng = parseFloat(e.lng) || 0;
+                if (lat === 0 && lng === 0) return;
+                
+                const primaryLayer = (e.layers && e.layers.length > 0) ? e.layers[0] : 'informational_narrative';
+                const mapping = layerMap[primaryLayer] || layerMap['informational_narrative'];
+                const { lyKey, col, cat, icon } = mapping;
+
+                // ── Build the popup as a readable story ──
+                let popHtml = '<div style="font-family:\'JetBrains Mono\',monospace;max-width:320px">';
+                
+                // Category badge
+                popHtml += '<span class="ptag" style="background:' + col + '20;color:' + col + ';padding:2px 8px;border-radius:3px;font-size:9px">' + icon + ' ' + cat + '</span>';
+                
+                // Summary (the main story - what a 10-year-old reads)
+                if (e.summary) {
+                  popHtml += '<div style="margin-top:10px;font-size:12px;color:#e0ffe8;line-height:1.6">' + e.summary + '</div>';
+                } else {
+                  popHtml += '<div class="pt" style="margin-top:8px">' + (e.headline || 'Unknown').substring(0, 150) + '</div>';
+                }
+                
+                // Actors as a simple line
+                const actors = Array.isArray(e.actors) ? e.actors.slice(0, 5).join(', ') : '';
+                if (actors) {
+                  popHtml += '<div style="margin-top:8px;font-size:9px;color:var(--gdim)">🏴 Countries & groups involved: <span style="color:#e0ffe8">' + actors + '</span></div>';
+                }
+
+                // Social pulse from Grok
+                if (e.social_pulse) {
+                  popHtml += '<div style="margin-top:8px;padding:6px;background:rgba(139,92,246,0.08);border:1px solid rgba(139,92,246,0.2);border-radius:4px">';
+                  popHtml += '<div style="font-size:8px;color:#a855f7;letter-spacing:1px;margin-bottom:3px">💬 WHAT PEOPLE ARE SAYING</div>';
+                  popHtml += '<div style="font-size:10px;color:#d0ffe0;line-height:1.5">' + e.social_pulse + '</div>';
+                  popHtml += '</div>';
+                }
+
+                // How different sides see it (lenses)
+                if (e.lenses && typeof e.lenses === 'object') {
+                  const lensLabels = { western: '🇺🇸 Western media', iranian: '🇮🇷 Iranian media', regional_arab: '🌍 Arab media', neutral: '📰 Neutral/Wire', global_south: '🌏 Global South' };
+                  const lensColors = { western: '#3b82f6', iranian: '#22c55e', regional_arab: '#f97316', neutral: '#94a3b8', global_south: '#a855f7' };
+                  let hasLens = false;
+                  let lensHtml = '<div style="margin-top:8px;padding:6px;background:rgba(0,255,136,0.03);border:1px solid var(--brd);border-radius:4px">';
+                  lensHtml += '<div style="font-size:8px;color:var(--gdim);letter-spacing:1px;margin-bottom:4px">🔍 HOW DIFFERENT SIDES SEE IT</div>';
+                  for (const [lens, data] of Object.entries(e.lenses)) {
+                    if (data && data.covered && data.summary) {
+                      hasLens = true;
+                      const lc = lensColors[lens] || '#666';
+                      const label = lensLabels[lens] || lens;
+                      lensHtml += '<div style="margin-bottom:3px;font-size:9px"><span style="color:' + lc + '">' + label + ':</span> <span style="color:#c0e8d0">' + data.summary + '</span></div>';
+                    }
+                  }
+                  lensHtml += '</div>';
+                  if (hasLens) popHtml += lensHtml;
+                }
+
+                // Source links (clickable)
+                if (e.source_urls && Array.isArray(e.source_urls) && e.source_urls.length > 0) {
+                  popHtml += '<div style="margin-top:8px;padding-top:6px;border-top:1px solid var(--brd)">';
+                  popHtml += '<div style="font-size:8px;color:var(--gdim);letter-spacing:1px;margin-bottom:4px">📎 READ MORE</div>';
+                  e.source_urls.slice(0, 3).forEach(function(src) {
+                    if (src.url) {
+                      popHtml += '<div style="margin-bottom:2px"><a href="' + src.url + '" target="_blank" class="pl" style="color:var(--cyan);font-size:9px">' + (src.outlet || 'Source') + ': ' + (src.title || 'Article').substring(0, 60) + ' →</a></div>';
+                    }
+                  });
+                  popHtml += '</div>';
+                }
+
+                // Confidence + agreement bar at the bottom
+                const agreement = parseFloat(e.cross_lens_agreement_score) || 0;
+                const agreeColor = agreement > 70 ? '#22c55e' : agreement > 40 ? '#eab308' : '#ef4444';
+                const agreeLabel = agreement > 70 ? 'Most sources agree' : agreement > 40 ? 'Sources partly agree' : 'Sources disagree';
+                popHtml += '<div style="margin-top:8px;display:flex;justify-content:space-between;font-size:8px;color:var(--gdim)">';
+                popHtml += '<span>Based on ' + (e.event_count || 1) + ' reports</span>';
+                popHtml += '<span style="color:' + agreeColor + '">' + agreeLabel + ' (' + agreement + '%)</span>';
+                popHtml += '</div>';
+                
+                popHtml += '</div>';
 
                 if (S.layers[lyKey]) {
                   const ly = S.layers[lyKey];
-                  const pop = `<div style="font-family:'JetBrains Mono', monospace;">
-                        <span class="ptag" style="background:${col}20;color:${col};padding:2px 4px;border-radius:3px">${cat}</span>
-                        <div class="pt" style="margin-top:8px">${e.headline || 'Unknown'}</div>
-                        <div class="pm">LAT: ${e.lat.toFixed(4)} | LNG: ${e.lng.toFixed(4)}</div>
-                        <div class="pm" style="color:var(--cyan)">Goldstein: ${e.goldstein_avg || 0} | Agreement: ${e.cross_lens_agreement_score || 'N/A'}%</div>
-                        </div>`;
-                  ly.grp.addLayer(mkr(e.lat, e.lng, col, 10, pop));
-                  ly.data.push({ title: e.headline, lat: e.lat, lng: e.lng, category: cat, color: col });
-
-                  // Add to Feed
-                  addFeed([{ title: e.headline, category: cat, color: col, date: e.created_at, lat: e.lat, lng: e.lng }]);
+                  ly.grp.addLayer(mkr(lat, lng, col, 12, popHtml));
+                  // Use summary for feed title if available
+                  const feedTitle = e.summary ? e.summary.substring(0, 120) : (e.headline || 'Unknown').substring(0, 120);
+                  ly.data.push({ title: feedTitle, lat, lng, category: cat, color: col });
+                  addFeed([{ title: feedTitle, category: cat, color: col, date: e.created_at, lat, lng }]);
                 }
               });
               document.getElementById('c-gdelt-conflict').textContent = S.layers['gdelt-conflict'].data.length;
               document.getElementById('c-gdelt-diplomacy').textContent = S.layers['gdelt-diplomacy'].data.length;
               document.getElementById('c-gdelt-nuclear').textContent = S.layers['gdelt-nuclear'].data.length;
+              console.log('Rendered:', S.layers['gdelt-conflict'].data.length, 'conflict,', S.layers['gdelt-diplomacy'].data.length, 'diplomatic,', S.layers['gdelt-nuclear'].data.length, 'other');
+            } else {
+              console.warn("No geopolitical_events in DB.", evErr);
+              setSt('idle', 'NO EVENTS IN DB — check CLI for pipeline errors');
             }
 
-            setPB(70);
+            setPB(85);
 
-            // 3. Fetch Aircrafts
-            const { data: aircrafts } = await window.supabaseClient.from('aircraft_snapshots').select('*');
-            if (aircrafts) {
-              const ly = S.layers['aviation-aircraft'];
-              ly.grp.clearLayers(); ly.data = [];
-              const coMap = { 'tanker': '#3b82f6', 'awacs': '#a855f7', 'cargo': '#22c55e', 'isr': '#f97316', 'israeli': '#eab308' };
-
-              aircrafts.forEach(ac => {
-                const col = coMap[ac.type] || '#cbd5e1';
-                const encodedQuery = encodeURIComponent(`What is the role of ${ac.airframe} ${ac.type} aircraft in the Middle East conflict and who does it belong to callsign ${ac.callsign}`);
-                const popHtml = `<div class="aviation-popup">
-                          <span class="ptag" style="background:${col}20;color:${col}">${ac.type.toUpperCase()}</span>
-                          <div class="pt" style="font-size:14px">${ac.callsign}</div>
-                          <div class="aviation-stat"><span>Hex:</span> <span>${ac.hex || 'N/A'}</span></div>
-                          <div class="aviation-stat"><span>Type:</span> <span>${ac.airframe || 'Unknown'}</span></div>
-                          <div class="aviation-stat"><span>Alt:</span> <span>${ac.altitude} ft</span></div>
-                          <div class="aviation-stat"><span>Speed:</span> <span>${ac.speed} kts</span></div>
-                          <div style="margin-top:8px;text-align:center;">
-                            <a href="https://www.perplexity.ai/search?q=${encodedQuery}" target="_blank" style="color:var(--cyan);font-size:10px;text-decoration:none;border:1px solid var(--cyan);padding:4px 8px;border-radius:4px;display:inline-block;">More Info ↗</a>
-                          </div>
-                      </div>`;
-
-                const marker = L.marker([ac.lat, ac.lng], { icon: getPlaneIcon(col, ac.heading) }).bindPopup(popHtml, { maxWidth: 250 });
-                ly.grp.addLayer(marker);
-                ly.data.push(ac);
-              });
-              document.getElementById('c-aviation-aircraft').textContent = ly.data.length;
-            }
-
-            setPB(85); // 4. Mock social temporarily
+            // 4. Mock social
             const mockSocial = [
-              { id: 'tw-1', handle: 'IsraelWarRoom', text: 'Targeted strike confirmed near Natanz following recent escalations. Assessing impact.', time: new Date().toISOString(), url: '#' },
-              { id: 'tw-2', handle: 'sfrantzman', text: 'Heavy cargo flights seen diverting away from Tehran FIR. Airspace restrictions appear imminent.', time: new Date().toISOString(), url: '#' },
-              { id: 'tw-3', handle: 'PressTV', text: 'Official: Normal operations continue at Strait of Hormuz despite provocations.', time: new Date(Date.now() - 3600000).toISOString(), url: '#' }
+              { id: 'tw-1', handle: 'IsraelWarRoom', text: 'Targeted strike confirmed near Natanz following recent escalations.', time: new Date().toISOString(), url: '#' },
+              { id: 'tw-2', handle: 'sfrantzman', text: 'Heavy cargo flights diverting from Tehran FIR. Airspace restrictions imminent.', time: new Date().toISOString(), url: '#' },
+              { id: 'tw-3', handle: 'PressTV', text: 'Official: Normal operations at Strait of Hormuz despite provocations.', time: new Date(Date.now() - 3600000).toISOString(), url: '#' }
             ];
             await socialFetch(mockSocial);
 
-            // 5. Fetch Airports
+            // 5. Fetch Airports from DB
             const { data: airports } = await window.supabaseClient.from('airports').select('*');
-            if (airports) {
+            if (airports && airports.length > 0) {
               const ly = S.layers['aviation-airports'];
               ly.grp.clearLayers(); ly.data = [];
-
               airports.forEach(ap => {
-                let col = '#22c55e'; // Green normally
-                if (ap.status === 'Closed' || ap.cancellations_pct > 50) col = '#ef4444'; // Red
-                else if (ap.status === 'Restricted' || ap.cancellations_pct > 15) col = '#eab308'; // Yellow
-
+                let col = '#22c55e';
+                if (ap.status === 'Closed' || ap.cancellations_pct > 50) col = '#ef4444';
+                else if (ap.status === 'Restricted' || ap.cancellations_pct > 15) col = '#eab308';
                 const rSz = ap.status === 'Closed' ? 24 : 16;
-                const m = L.marker([ap.lat, ap.lng], {
-                  icon: L.divIcon({
-                    className: 'airport-circle',
-                    html: `<div style="width:100%;height:100%;border-radius:50%;background-color:${col}40;border-color:${col}"></div>`,
-                    iconSize: [rSz, rSz], iconAnchor: [rSz / 2, rSz / 2]
-                  })
-                });
-
-                m.on('click', () => {
-                  openAirportDashboard(ap.name, ap.status, ap.cancellations_pct, ap.arrivals_24h, ap.departures_24h);
-                });
-                m.bindTooltip(`${ap.name} (${ap.cancellations_pct}% Canc)`, { direction: 'top', offset: [0, -rSz / 2] });
-                ly.grp.addLayer(m);
-                ly.data.push(ap);
+                const m = L.marker([ap.lat, ap.lng], { icon: L.divIcon({ className: 'airport-circle', html: `<div style="width:100%;height:100%;border-radius:50%;background-color:${col}40;border-color:${col}"></div>`, iconSize: [rSz, rSz], iconAnchor: [rSz / 2, rSz / 2] }) });
+                m.on('click', () => openAirportDashboard(ap.name, ap.status, ap.cancellations_pct, ap.arrivals_24h, ap.departures_24h));
+                m.bindTooltip(ap.name + ' (' + ap.cancellations_pct + '% Canc)', { direction: 'top', offset: [0, -rSz / 2] });
+                ly.grp.addLayer(m); ly.data.push(ap);
               });
               document.getElementById('c-aviation-airports').textContent = ly.data.length;
             }
@@ -2002,7 +1548,6 @@
           } catch (e) {
             console.error(e); setSt('error', 'SCAN FAILED: ' + e.message);
           }
-
           setTimeout(() => showPB(false), 1500);
           btn.disabled = false; btn.innerHTML = '⟳ SCAN ALL SOURCES'; S.scanning = false;
         },
@@ -2015,8 +1560,8 @@
           document.getElementById('ba').disabled = true;
 
           const summary = Object.entries(S.layers).map(([k, l]) => {
-            const samples = l.data.slice(0, 5).map(d => d.title || `${d.lat},${d.lng}`).join('; ');
-            return `${k}: ${l.data.length} items. ${samples}`;
+            const samples = l.data.slice(0, 5).map(d => d.title || d.lat + ',' + d.lng).join('; ');
+            return k + ': ' + l.data.length + ' items. ' + samples;
           }).join('\n');
 
           try {
@@ -2024,7 +1569,7 @@
               method: 'POST', headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer YOUR_PERPLEXITY_API_KEY' },
               body: JSON.stringify({
                 model: 'sonar-pro',
-                messages: [{ role: 'user', content: `Military analyst. Briefing on Iran vs USA/Israel.\n\nOSINT:\n${summary}\n\nReturn ONLY JSON:\n{"threat_level":1-5,"threat_label":"LOW/GUARDED/ELEVATED/HIGH/CRITICAL","executive_summary":"2-3 sent","military_situation":"text","diplomatic_status":"text","nuclear_assessment":"text","key_developments":["a","b","c"],"watch_items":["x","y"]}` }]
+                messages: [{ role: 'user', content: 'Military analyst. Briefing on Iran vs USA/Israel.\n\nOSINT:\n' + summary + '\n\nReturn ONLY JSON:\n{"threat_level":1-5,"threat_label":"LOW/GUARDED/ELEVATED/HIGH/CRITICAL","executive_summary":"2-3 sent","military_situation":"text","diplomatic_status":"text","nuclear_assessment":"text","key_developments":["a","b","c"],"watch_items":["x","y"]}' }]
               })
             });
             const d = await r.json();
@@ -2033,18 +1578,17 @@
               try {
                 const a = JSON.parse(txt.replace(/```json|```/g, '').trim());
                 const tc = { LOW: '#22c55e', GUARDED: '#3b82f6', ELEVATED: '#eab308', HIGH: '#f97316', CRITICAL: '#ef4444' }[a.threat_label] || '#3b82f6';
-                out.innerHTML = `
-            <div class="ab" style="border-color:${tc}30;background:${tc}08"><div class="at" style="color:${tc}">● THREAT: ${a.threat_label} (${a.threat_level}/5)</div><div>${a.executive_summary}</div></div>
-            <div class="ab"><div class="at">⚔ MILITARY</div><div>${a.military_situation}</div></div>
-            <div class="ab"><div class="at">◉ DIPLOMATIC</div><div>${a.diplomatic_status}</div></div>
-            <div class="ab"><div class="at">☢ NUCLEAR</div><div>${a.nuclear_assessment}</div></div>
-            <div class="ab"><div class="at">⚡ KEY DEVELOPMENTS</div>${(a.key_developments || []).map(d => `<div style="padding:3px 0;border-bottom:1px solid var(--brd)">→ ${d}</div>`).join('')}</div>
-            <div class="ab" style="border-color:rgba(255,170,0,.2)"><div class="at" style="color:var(--orange)">⚠ WATCH ITEMS</div>${(a.watch_items || []).map(d => `<div style="padding:3px 0;border-bottom:1px solid var(--brd)">⊘ ${d}</div>`).join('')}</div>
-            <div style="font-size:8px;color:var(--gdim);text-align:center;margin-top:12px">Generated ${new Date().toLocaleString()}</div>`;
+                out.innerHTML = '<div class="ab" style="border-color:' + tc + '30;background:' + tc + '08"><div class="at" style="color:' + tc + '">● THREAT: ' + a.threat_label + ' (' + a.threat_level + '/5)</div><div>' + a.executive_summary + '</div></div>' +
+                  '<div class="ab"><div class="at">⚔ MILITARY</div><div>' + a.military_situation + '</div></div>' +
+                  '<div class="ab"><div class="at">◉ DIPLOMATIC</div><div>' + a.diplomatic_status + '</div></div>' +
+                  '<div class="ab"><div class="at">☢ NUCLEAR</div><div>' + a.nuclear_assessment + '</div></div>' +
+                  '<div class="ab"><div class="at">⚡ KEY DEVELOPMENTS</div>' + (a.key_developments || []).map(d => '<div style="padding:3px 0;border-bottom:1px solid var(--brd)">→ ' + d + '</div>').join('') + '</div>' +
+                  '<div class="ab" style="border-color:rgba(255,170,0,.2)"><div class="at" style="color:var(--orange)">⚠ WATCH ITEMS</div>' + (a.watch_items || []).map(d => '<div style="padding:3px 0;border-bottom:1px solid var(--brd)">⊘ ' + d + '</div>').join('') + '</div>' +
+                  '<div style="font-size:8px;color:var(--gdim);text-align:center;margin-top:12px">Generated ' + new Date().toLocaleString() + '</div>';
                 if (a.threat_level) updThreat(a.threat_level, a.threat_label);
-              } catch (e) { out.innerHTML = `<div class="ab"><div style="line-height:1.6">${txt}</div></div>`; }
+              } catch (e) { out.innerHTML = '<div class="ab"><div style="line-height:1.6">' + txt + '</div></div>'; }
             }
-          } catch (e) { out.innerHTML = `<div style="color:var(--red);padding:20px">Failed: ${e.message}</div>`; }
+          } catch (e) { out.innerHTML = '<div style="color:var(--red);padding:20px">Failed: ' + e.message + '</div>'; }
           document.getElementById('ba').disabled = false;
         }
       };

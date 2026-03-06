@@ -20,19 +20,24 @@ app.add_middleware(
 )
 
 class PipelineRequest(BaseModel):
-    # Depending on trigger needs, could pass start/end dates, testing flags, etc.
     run_mode: str = "scheduled"
     raw_events: list = None
 
 def run_geopolitics_pipeline(raw_events=None):
     logger.info("Pipeline started execution in background.")
     try:
-        from agent_graph import build_and_run_graph
-        build_and_run_graph(injected_events=raw_events)
+        from agent_graph import run_synchronous_pipeline
+        run_synchronous_pipeline()
     except Exception as e:
         logger.error(f"Pipeline failed: {str(e)}", exc_info=True)
     finally:
-        logger.info("Pipeline finished execution.")
+        logger.info("Pipeline finished execution, releasing lock.")
+        try:
+            from supabase import create_client
+            sb = create_client(config.SUPABASE_URL, config.SUPABASE_SERVICE_ROLE_KEY)
+            sb.table("pipeline_state").update({"is_running": False}).eq("id", 1).execute()
+        except Exception as e:
+            logger.warning(f"Failed to release pipeline lock: {e}")
 
 @app.post("/run-pipeline")
 async def trigger_pipeline(
@@ -44,10 +49,42 @@ async def trigger_pipeline(
         logger.warning("Unauthorized pipeline trigger attempt.")
         raise HTTPException(status_code=401, detail="Unauthorized")
     
+    # Set is_running=true NOW (synchronously) so the frontend sees it
+    # immediately when polling — not 6+ seconds later when the background
+    # task finishes importing agent_graph
+    try:
+        from supabase import create_client
+        sb = create_client(config.SUPABASE_URL, config.SUPABASE_SERVICE_ROLE_KEY)
+        sb.table("pipeline_state").update({
+            "is_running": True,
+            "started_at": __import__('datetime').datetime.now(__import__('datetime').timezone.utc).isoformat()
+        }).eq("id", 1).execute()
+        logger.info("Pipeline lock set synchronously.")
+    except Exception as e:
+        logger.warning(f"Failed to pre-set pipeline lock: {e}")
+    
     logger.info(f"Received valid pipeline trigger (mode: {req.run_mode}). Queuing background task.")
     background_tasks.add_task(run_geopolitics_pipeline, req.raw_events)
     
     return {"status": "accepted", "message": "Pipeline queued for execution."}
+
+@app.get("/pipeline-status")
+def pipeline_status():
+    """Check if the pipeline is currently running. Frontend polls this after triggering."""
+    try:
+        from supabase import create_client
+        sb = create_client(config.SUPABASE_URL, config.SUPABASE_SERVICE_ROLE_KEY)
+        res = sb.table("pipeline_state").select("is_running, started_at").eq("id", 1).execute()
+        if res.data:
+            row = res.data[0]
+            return {
+                "is_running": row.get("is_running", False),
+                "started_at": row.get("started_at"),
+            }
+        return {"is_running": False, "started_at": None}
+    except Exception as e:
+        logger.error(f"Pipeline status check failed: {e}")
+        return {"is_running": False, "error": str(e)}
 
 @app.get("/fetch-gdelt")
 def fetch_gdelt():
