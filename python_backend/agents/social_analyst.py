@@ -9,7 +9,7 @@ logger = logging.getLogger(__name__)
 
 def call_grok_with_retry(prompt: str, max_retries=3) -> dict:
     if not config.GROK_API_KEY:
-        logger.error("No GROK_API_KEY")
+        logger.warning("No GROK_API_KEY configured, skipping social analysis")
         return None
         
     url = "https://api.x.ai/v1/chat/completions"
@@ -18,7 +18,7 @@ def call_grok_with_retry(prompt: str, max_retries=3) -> dict:
         "Content-Type": "application/json"
     }
     data = {
-        "model": "grok-2-latest",
+        "model": "grok-4-1-fast-reasoning",
         "messages": [
             {"role": "system", "content": "You are a social media trends analyzer. Return ONLY valid JSON."},
             {"role": "user", "content": prompt}
@@ -40,7 +40,7 @@ def call_grok_with_retry(prompt: str, max_retries=3) -> dict:
             return json.loads(clean)
         except json.JSONDecodeError as e:
             logger.warning(f"Grok returned non-JSON: {e}")
-            return {"social_pulse": "Mixed reactions", "sentiment": 0.0}
+            return {"social_pulse": "Mixed reactions on social media.", "sentiment": 0.0}
         except RequestException as e:
             logger.error(f"Grok request error: {e}")
             sleep_time = (2 ** attempt) * 2
@@ -59,28 +59,32 @@ def stage_3_social_analysis(state: dict) -> dict:
     def process_cluster(cluster):
         headline = cluster.get("headline", "")
         actors = ", ".join(cluster.get("actors", []))
+        region = cluster.get("region", "")
         
-        prompt = f"""Analyze the likely social media reaction to this news on X/Twitter. Return ONLY JSON:
+        prompt = f"""Analyze the social media reaction to this news event on X/Twitter. Return ONLY JSON:
 
+Region: {region}
 Headline: {headline}
 Actors: {actors}
 
 {{
-    "social_pulse": "1 sentence describing the dominant mood on social media regarding this.",
-    "sentiment": 0.0  // Score from -1.0 (very negative) to 1.0 (very positive)
+    "social_pulse": "2-3 sentences describing what people on social media are saying about this. Use simple language anyone can understand.",
+    "sentiment": 0.0
 }}
+
+The sentiment score should be from -1.0 (very negative reaction) to 1.0 (very positive reaction).
 """
         result = call_grok_with_retry(prompt)
         if result:
             cluster["social_pulse"] = result.get("social_pulse", "Mixed reactions online.")
             cluster["sentiment"] = result.get("sentiment", 0.0)
         else:
-            cluster["social_pulse"] = "Data unavailable"
+            cluster["social_pulse"] = "Social media data currently unavailable."
             cluster["sentiment"] = 0.0
             
         return cluster
 
-    with concurrent.futures.ThreadPoolExecutor(max_workers=10) as executor:
+    with concurrent.futures.ThreadPoolExecutor(max_workers=6) as executor:
         enriched_clusters = list(executor.map(process_cluster, clusters))
         
     return {"clusters": enriched_clusters}

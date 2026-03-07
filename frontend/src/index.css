@@ -109,3 +109,8 @@ body {
 .pulse-marker.selected .pulse-marker-core {
   border-width: 3px;
 }
+
+/* Spinner animation for pipeline button */
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
