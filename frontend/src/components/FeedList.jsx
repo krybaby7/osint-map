@@ -1,4 +1,4 @@
-import { CATEGORY_META } from "../App";
+import { CATEGORY_META } from "../lib/categoryMeta";
 
 export default function FeedList({ stories, selectedId, onSelect, selectedDay }) {
     const filtered = stories.filter(s => !selectedDay || s.event_date === selectedDay);
@@ -34,7 +34,7 @@ export default function FeedList({ stories, selectedId, onSelect, selectedDay })
                             {story.title}
                         </div>
                         <div style={{ fontSize: 9, color: "#00ff8840", marginTop: 4 }}>
-                            📍 {story.region.replace('_', ' ').toUpperCase()} · {story.event_date}
+                            ðŸ“ {story.region.replace('_', ' ').toUpperCase()} Â· {story.event_date}
                         </div>
                     </div>
                 );
@@ -42,3 +42,4 @@ export default function FeedList({ stories, selectedId, onSelect, selectedDay })
         </div>
     );
 }
+

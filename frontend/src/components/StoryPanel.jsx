@@ -1,4 +1,4 @@
-import { CATEGORY_META } from "../App";
+import { CATEGORY_META } from "../lib/categoryMeta";
 
 const OWNERSHIP_COLORS = {
     independent: { bg: "#16a34a", label: "Independent" },
@@ -16,10 +16,10 @@ const OWNERSHIP_COLORS = {
 };
 
 const CONFIDENCE_META = {
-    HIGH: { color: "#22c55e", label: "✓ HIGH CONFIDENCE" },
-    MEDIUM: { color: "#eab308", label: "◎ MEDIUM CONFIDENCE" },
-    LOW: { color: "#f97316", label: "⚠ LOW CONFIDENCE" },
-    DEVELOPING: { color: "#ef4444", label: "◎ DEVELOPING" },
+    HIGH: { color: "#22c55e", label: "âœ“ HIGH CONFIDENCE" },
+    MEDIUM: { color: "#eab308", label: "â—Ž MEDIUM CONFIDENCE" },
+    LOW: { color: "#f97316", label: "âš  LOW CONFIDENCE" },
+    DEVELOPING: { color: "#ef4444", label: "â—Ž DEVELOPING" },
 };
 
 function SourceCard({ source }) {
@@ -43,7 +43,7 @@ function SourceCard({ source }) {
                     }}>{own.label}</span>
                 </div>
                 <a href={source.article_url} target="_blank" rel="noopener noreferrer" style={{ fontSize: 9, color: "#06b6d4", textDecoration: "none" }}>
-                    Read →
+                    Read â†’
                 </a>
             </div>
 
@@ -88,12 +88,12 @@ export default function StoryPanel({ story, onClose }) {
                     <button onClick={onClose} style={{
                         background: "none", border: "1px solid #00ff8820", color: "#00ff8860",
                         padding: "2px 8px", borderRadius: 3, cursor: "pointer", fontSize: 11, fontFamily: "monospace"
-                    }}>✕</button>
+                    }}>âœ•</button>
                 </div>
                 <div style={{ fontSize: 18, color: "#e0ffe8", fontWeight: "bold", marginBottom: 6 }}>{story.title}</div>
                 <div style={{ fontSize: 8, color: conf.color, letterSpacing: 1, marginBottom: 6 }}>{conf.label}</div>
                 <div style={{ fontSize: 10, color: "#00ff8860", marginBottom: 2 }}>
-                    📍 {story.region.replace('_', ' ').toUpperCase()} · {story.event_date} · {story.event_count} articles covering this
+                    ðŸ“ {story.region.replace('_', ' ').toUpperCase()} Â· {story.event_date} Â· {story.event_count} articles covering this
                 </div>
             </div>
 
@@ -119,7 +119,7 @@ export default function StoryPanel({ story, onClose }) {
                         border: "1px solid #8b5cf625", borderRadius: 6, marginBottom: 16,
                     }}>
                         <div style={{ fontSize: 9, color: "#8b5cf6", letterSpacing: 1, marginBottom: 4, fontWeight: 700 }}>
-                            💬 WHAT X/TWITTER IS SAYING
+                            ðŸ’¬ WHAT X/TWITTER IS SAYING
                         </div>
                         <div style={{ fontSize: 11, color: "#d0ffe0", lineHeight: 1.5 }}>{story.social_pulse}</div>
                     </div>
@@ -132,7 +132,7 @@ export default function StoryPanel({ story, onClose }) {
                         marginBottom: 10, fontWeight: 700,
                         paddingBottom: 6, borderBottom: "1px solid #00ff8815",
                     }}>
-                        📰 THE SAME STORY, TOLD BY DIFFERENT OWNERS
+                        ðŸ“° THE SAME STORY, TOLD BY DIFFERENT OWNERS
                     </div>
 
                     <div style={{ fontSize: 10, color: "#94a3b8", marginBottom: 12, lineHeight: 1.5 }}>
@@ -153,7 +153,7 @@ export default function StoryPanel({ story, onClose }) {
                         border: "1px solid #1a2f1e", borderRadius: 6,
                     }}>
                         <div style={{ fontSize: 9, letterSpacing: 1, color: "#00ff8860", marginBottom: 8, fontWeight: 700 }}>
-                            🔑 OWNERSHIP KEY IN THIS STORY
+                            ðŸ”‘ OWNERSHIP KEY IN THIS STORY
                         </div>
                         <div style={{ display: "flex", flexWrap: "wrap", gap: 6 }}>
                             {Object.entries(OWNERSHIP_COLORS).filter(([k]) =>
@@ -171,3 +171,4 @@ export default function StoryPanel({ story, onClose }) {
         </div>
     );
 }
+

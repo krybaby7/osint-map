@@ -1,0 +1,122 @@
+[
+  {
+    "party_a": "Saudi Arabian Government / Royal Family",
+    "party_a_type": "owner",
+    "party_b": "Bloomberg LP",
+    "party_b_type": "owner",
+    "cooperation": "Joint Venture – Asharq News",
+    "description": "Asharq News is a joint venture between Bloomberg Media and Saudi Research and Media Group (SRMG), which is linked to the Saudi government/royal family. The channel provides Arabic-language business and financial news.",
+    "started_date": "2020",
+    "is_current": true
+  },
+  {
+    "party_a": "UAE Federal Government / Abu Dhabi Ruling Family",
+    "party_a_type": "owner",
+    "party_b": "BBC (Public Corporation)",
+    "party_b_type": "owner",
+    "cooperation": "Joint Venture – Sky News Arabia",
+    "description": "Sky News Arabia is a 50/50 joint venture between Abu Dhabi Media Investment Corporation (ADMIC), linked to the UAE ruling family, and Sky News (a subsidiary of the BBC's commercial arm / formerly Sky plc). The channel broadcasts Arabic-language news.",
+    "started_date": "2012",
+    "is_current": true
+  },
+  {
+    "party_a": "Kremlin / Russian Federal Government",
+    "party_a_type": "owner",
+    "party_b": "Chinese Communist Party (CCP) / State Council",
+    "party_b_type": "owner",
+    "cooperation": "Content Sharing & Cross-Promotion Agreement",
+    "description": "RT and CGTN/Xinhua have formal content-sharing and cross-promotion agreements, amplifying each other's narratives on international platforms as part of broader Russia-China media cooperation aligned with their strategic partnership.",
+    "started_date": "2015",
+    "is_current": true
+  },
+  {
+    "party_a": "Venezuelan / Cuban / Bolivarian Alliance States",
+    "party_a_type": "owner",
+    "party_b": "Kremlin / Russian Federal Government",
+    "party_b_type": "owner",
+    "cooperation": "Content Distribution & Editorial Alignment",
+    "description": "TeleSUR and RT have maintained content-sharing and editorial alignment agreements, distributing each other's content and coordinating anti-Western narratives across Latin America and globally.",
+    "started_date": "2014",
+    "is_current": true
+  },
+  {
+    "party_a": "TV-Novosti (RT Parent)",
+    "party_a_type": "owner",
+    "party_b": "Rossiya Segodnya",
+    "party_b_type": "owner",
+    "cooperation": "Unified Editorial Leadership",
+    "description": "Margarita Simonyan simultaneously holds the editor-in-chief role at both RT (under TV-Novosti) and Rossiya Segodnya (parent of Sputnik), creating a unified editorial structure across Russia's two primary international state media operations.",
+    "started_date": null,
+    "is_current": true
+  },
+  {
+    "party_a": "Mehr News Agency (MNA)",
+    "party_a_type": "owner",
+    "party_b": "Sputnik",
+    "party_b_type": "outlet",
+    "cooperation": "Cooperation Agreement",
+    "description": "In 2018, Mehr News Agency (MNA) and Russian Sputnik signed a cooperation agreement.",
+    "started_date": "2018",
+    "is_current": false
+  },
+  {
+    "party_a": "IMI (International Media Investments)",
+    "party_a_type": "owner",
+    "party_b": "Sky News",
+    "party_b_type": "outlet",
+    "cooperation": "Joint Venture",
+    "description": "Sky News Arabia is a joint venture between IMI (owned by Sheikh Mansour bin Zayed Al Nahyan) and Sky News UK. Launched in 2012 as a partnership between Abu Dhabi Media Investment Corporation and BSkyB.",
+    "started_date": "2012",
+    "is_current": true
+  },
+  {
+    "party_a": "SRMG (Saudi Research and Media Group)",
+    "party_a_type": "owner",
+    "party_b": "Asharq News",
+    "party_b_type": "outlet",
+    "cooperation": "Content Partnership",
+    "description": "Asharq News (SRMG subsidiary) has a Bloomberg content partnership, providing international financial and business news content.",
+    "started_date": "2020",
+    "is_current": true
+  },
+  {
+    "party_a": "TV-Novosti (RT Parent)",
+    "party_a_type": "owner",
+    "party_b": "China Media Group (CMG)",
+    "party_b_type": "owner",
+    "cooperation": "Joint TV Content Production Agreement",
+    "description": "Russia and China signed a formal five-year automatically renewable pact in March 2023 aimed at promoting cultural exchanges and TV collaboration, including joint production of TV content and mutual broadcasting of television channel programs.",
+    "started_date": "2023-03",
+    "is_current": true
+  },
+  {
+    "party_a": "Rossiya Segodnya",
+    "party_a_type": "owner",
+    "party_b": "China Media Group (CMG)",
+    "party_b_type": "owner",
+    "cooperation": "Content Amplification / Editorial Alignment",
+    "description": "Xi Jinping published a signed article on the website of RIA Novosti ahead of his 2023 state visit to Russia, reflecting close editorial coordination between Chinese and Russian state media. The 2024 China-Russia joint statement pledged to strengthen media exchanges and support high-quality content cooperation.",
+    "started_date": "2023",
+    "is_current": true
+  },
+  {
+    "party_a": "Mehr News Agency (MNA)",
+    "party_a_type": "owner",
+    "party_b": "Rossiya Segodnya",
+    "party_b_type": "owner",
+    "cooperation": "News and Analysis Sharing Agreement",
+    "description": "Iran's Mehr News Agency and Russia's Sputnik (under Rossiya Segodnya) signed a cooperation agreement in 2018 to share news and analysis products, contributing to trilateral Russia-China-Iran propaganda amplification particularly in Latin America and the Caribbean.",
+    "started_date": "2018",
+    "is_current": true
+  },
+  {
+    "party_a": "TASS",
+    "party_a_type": "outlet",
+    "party_b": "Anadolu",
+    "party_b_type": "outlet",
+    "cooperation": "Content Exchange Agreement",
+    "description": "TASS (Russia) signed a cooperation deal with Turkey's Anadolu Agency for content exchange.",
+    "started_date": null,
+    "is_current": true
+  }
+]

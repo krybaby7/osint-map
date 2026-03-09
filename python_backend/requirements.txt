@@ -11,3 +11,4 @@ numpy
 google-generativeai
 requests
 pip-system-certs
+websockets

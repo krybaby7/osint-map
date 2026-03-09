@@ -181,12 +181,10 @@ const SwotCard = ({ strengths, weaknesses, opportunities, risks }) => (
     </div>
 );
 
-export default function DemographicsDashboard() {
-    const [activeTab, setActiveTab] = useState('USA');
-
-    const TabButton = ({ country }) => (
+function TabButton({ country, activeTab, onSelect }) {
+    return (
         <button
-            onClick={() => setActiveTab(country)}
+            onClick={() => onSelect(country)}
             style={{
                 padding: '12px 24px',
                 fontSize: '14px',
@@ -203,6 +201,9 @@ export default function DemographicsDashboard() {
             {country}
         </button>
     );
+}
+export default function DemographicsDashboard() {
+    const [activeTab, setActiveTab] = useState('USA');
 
     return (
         <div style={{
@@ -221,8 +222,8 @@ export default function DemographicsDashboard() {
                         <div style={{ fontSize: '12px', color: '#888', marginTop: '4px' }}>Objective analysis of internal systemic factors</div>
                     </div>
                     <div style={{ display: 'flex', gap: '8px' }}>
-                        <TabButton country="USA" />
-                        <TabButton country="IRAN" />
+                        <TabButton country="USA" activeTab={activeTab} onSelect={setActiveTab} />
+                        <TabButton country="IRAN" activeTab={activeTab} onSelect={setActiveTab} />
                     </div>
                 </div>
             </div>
@@ -564,3 +565,4 @@ export default function DemographicsDashboard() {
         </div>
     );
 }
+
